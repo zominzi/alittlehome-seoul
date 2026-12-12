@@ -1,0 +1,2226 @@
+<!DOCTYPE html>
+<html lang="en" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Two private two-bedroom homes in Mapo-gu, Seoul — one in Mangwon by the Han river, one in Daeheung between Ewha, Sogang and Sinchon. Monthly stays from ₩1,600,000 for 30 nights, booked directly with the host — no platform fee.">
+<title>A little home · Direct booking</title>
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  /* One theme only — white page, black ink, beige and brown accents.
+     No dark-mode block on purpose: the page stays light on every device. */
+  :root{
+    color-scheme:light;
+    color-scheme:only light;
+    --paper:#FFFFFF;
+    --surface:#FFFFFF;
+    --card:#FAF8F5;
+    --card2:#F4ECE1;
+    --plan-f1:#FAF8F5;
+    --plan-f2:#F4ECE1;
+    --plan-f3:#FFFFFF;
+    --plan-f4:#EFE6D8;
+    --ink:#141414;
+    --ink2:#444444;
+    --ink3:#767676;
+    --line:#E8E3DC;
+    --line2:#F0EBE3;
+    --accent:#4E3426;
+    --accent2:#7C4D2B;
+    --accent-soft:#F4ECE1;
+    --band:#F1E6D6;
+    --clay:#7C4D2B;
+    --hatch:#C8BEB1;
+    --btn:#4E3426;
+    --btn-ink:#FFFFFF;
+    --shadow:0 1px 2px rgba(20,20,20,.04), 0 18px 38px -24px rgba(20,20,20,.16);
+    --r:16px;
+  }
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background-color:var(--paper);
+    background-image:radial-gradient(640px 440px at 100% 0, rgba(244,236,225,.5) 0%, rgba(255,255,255,0) 64%);
+    background-repeat:no-repeat;
+    color:var(--ink);
+    font-family:Pretendard,"Pretendard Variable",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.62;
+    letter-spacing:-0.005em;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:calc(44px + env(safe-area-inset-bottom));
+  }
+  h1,h2,h3,h4{font-weight:400;margin:0}
+  p{margin:0}
+  a{color:inherit}
+  svg{display:block;max-width:100%}
+  ::selection{background:var(--card2);color:var(--ink)}
+
+  .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px;position:relative}
+  @media (min-width:760px){ .wrap{padding:0 40px} }
+
+  .display,h1,h2,h3,.num-hero{font-family:Hahmlet,Georgia,"Times New Roman",serif;font-weight:500}
+  .eyebrow{
+    font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ink3);
+    margin:0;
+  }
+  .sec-h{display:flex;align-items:center;gap:14px;margin:0 0 14px}
+  .sec-h > span{
+    font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ink3);white-space:nowrap;
+  }
+  .sec-h::after{content:"";flex:1 1 auto;height:1px;background:var(--line)}
+
+  /* ---------- top bar ---------- */
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:calc(22px + env(safe-area-inset-top)) 0 0}
+  .mark{font-size:11px;font-weight:600;letter-spacing:.28em;text-transform:uppercase}
+  .top-link{
+    font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink3);
+    border-bottom:1px solid var(--line);padding-bottom:2px;
+  }
+  .top-link:hover{color:var(--ink);border-color:var(--ink)}
+
+  /* ---------- hero ---------- */
+  .hero{padding:20px 0 0;position:relative}
+  .hero h1{
+    font-size:clamp(31px,8.4vw,62px);
+    line-height:1.05;
+    letter-spacing:-.025em;
+    margin:10px 0 0;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent2)}
+  .hero .sub{
+    margin-top:16px;max-width:44ch;color:var(--ink2);font-size:16.5px;line-height:1.6;
+  }
+  @media (min-width:760px){ .hero .sub{font-size:17.5px;line-height:1.62} }
+  .hero .lede{
+    margin-top:22px;max-width:46ch;color:var(--ink2);font-size:16.5px;line-height:1.66;
+  }
+  .figures{
+    list-style:none;margin:40px 0 0;padding:16px 0;
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 8px;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .figures li{min-width:0}  .figures b{
+    display:block;font-family:Hahmlet,Georgia,serif;font-size:26px;font-weight:500;line-height:1.15;letter-spacing:-.01em;
+    font-variant-numeric:tabular-nums;
+  }
+  .figures span{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);margin-top:4px}
+  @media (min-width:760px){
+    .figures{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+  }
+
+  /* ---------- both homes at a glance ---------- */
+  .glance{margin-top:52px;padding-top:6px}
+  .glance .eyebrow{margin:0 0 12px}
+  .glance .lede{margin:0;max-width:64ch;color:var(--ink2);font-size:15.5px;line-height:1.7}
+  .figures.fig-plan{margin:24px 0 0;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}
+  .figures.fig-plan b{font-size:22px}
+  .figures.fig-plan span{font-size:9.5px;letter-spacing:.12em;line-height:1.4}
+
+  /* ---------- home switch ---------- */
+  .switch{
+    display:grid;grid-template-columns:1fr 1fr;margin:26px 0 0;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .switch button{
+    -webkit-appearance:none;appearance:none;background:none;border:0;border-right:1px solid var(--line);
+    padding:16px 12px 17px;text-align:left;font:inherit;color:var(--ink3);cursor:pointer;min-width:0;
+    display:grid;gap:2px;transition:color .2s, background .2s;
+  }
+  .switch button:last-child{border-right:0}
+  .switch button:hover{color:var(--ink2)}
+  .switch button[aria-selected="true"]{color:var(--ink);box-shadow:inset 0 2px 0 0 var(--accent);background:var(--accent-soft)}
+  .switch .num{font-size:10px;letter-spacing:.22em;color:var(--ink3)}
+  .switch .nm{font-family:Hahmlet,Georgia,serif;font-size:20px;line-height:1.25;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .switch .avail{font-size:11.5px;letter-spacing:.04em;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  @media (min-width:760px){
+    .switch button{padding:20px 24px 21px}
+    .switch .nm{font-size:23px}
+  }
+
+  /* ---------- panel ---------- */
+  .panel{display:grid;gap:26px;padding:26px 0 0;grid-template-columns:minmax(0,1fr)}
+  .panel > .album{order:0;margin:0 0 4px}
+  .p-head{order:1}
+  .rate{order:2}
+  .p-body{order:3}
+  @media (min-width:980px){
+    .panel{
+      grid-template-columns:minmax(0,1.4fr) minmax(0,.9fr);
+      grid-template-areas:"album album" "head rate" "body rate";
+      gap:0 64px;align-items:start;padding-top:34px;
+    }
+    .panel > .album{grid-area:album;order:initial;margin-bottom:34px}
+    .p-head{grid-area:head;order:initial}
+    .p-body{grid-area:body;order:initial}
+    .rate{grid-area:rate;order:initial;align-self:start}
+  }
+  .p-head h2{
+    font-size:clamp(30px,7.6vw,44px);line-height:1.08;letter-spacing:-.02em;
+    margin:14px 0 0;
+  }
+  .p-head .ko{font-size:13.5px;color:var(--ink3);letter-spacing:.02em;margin-top:10px}
+  .p-head .lede{color:var(--ink2);margin-top:20px;max-width:52ch;font-size:15.5px;line-height:1.7}
+  .chip-avail{
+    display:inline-block;margin-top:18px;border:1px solid #EFE1D2;background:var(--accent-soft);
+    color:var(--clay);border-radius:999px;padding:5px 13px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
+  }
+
+  .block{margin-top:44px}
+  .hl{list-style:none;margin:0;padding:0}
+  .hl li{padding:15px 0;border-top:1px solid var(--line2)}
+  .hl li:first-child{border-top:0;padding-top:2px}
+  .hl b{display:block;font-size:15px;font-weight:600;letter-spacing:-.005em}
+  .hl span{display:block;color:var(--ink2);font-size:14.5px;line-height:1.62;margin-top:3px}
+
+  .facts{display:grid;gap:0;margin:0}
+  .facts > div{
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:16px;
+    padding:9px 0;border-top:1px solid var(--line2);align-items:baseline;
+  }
+  .facts > div:first-child{border-top:0}
+  .facts dt{color:var(--ink3);font-size:13px;letter-spacing:.02em}
+  .facts dd{margin:0;font-size:14px;text-align:right;color:var(--ink)}
+
+  .walks,.tiers{list-style:none;margin:0;padding:0}
+  .walks li,.tiers li{display:flex;align-items:baseline;gap:10px;padding:8px 0;border-top:1px solid var(--line2);font-size:14px}
+  .walks li:first-child,.tiers li:first-child{border-top:0}
+  .walks .to,.tiers .n{color:var(--ink2);flex:0 1 auto;min-width:0}
+  .walks .dots,.tiers .dots{flex:1 1 auto;height:1px;border-bottom:1px dotted var(--line);transform:translateY(-3px)}
+  .walks .min,.tiers .g{flex:0 0 auto;font-variant-numeric:tabular-nums;color:var(--ink)}
+  .tiers .g{font-weight:600}
+
+  .tier-note{font-size:12.5px;color:var(--ink3);line-height:1.55;margin-top:12px;padding-left:16px;position:relative}
+  .tier-note::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:1px;background:var(--ink3)}
+
+  .notes{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .notes li{position:relative;padding-left:16px;color:var(--ink2);font-size:14px;line-height:1.6}
+  .notes li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:1px;background:var(--ink3)}
+
+  /* ---------- prohibited ---------- */
+  .bans{
+    list-style:none;margin:0;padding:4px 15px;
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+  }
+  .bans li{
+    display:grid;grid-template-columns:15px minmax(0,1fr);gap:10px;align-items:start;
+    padding:11px 0;border-top:1px solid var(--line);font-size:13.6px;line-height:1.5;color:var(--ink2);
+  }
+  .bans li:first-child{border-top:0}
+  .bans .bx{color:var(--clay);font-size:11px;line-height:1.9;font-weight:600}
+  .bans b{display:block;color:var(--ink);font-weight:600;font-size:14px;line-height:1.35}
+
+  .amens{display:grid;gap:26px}
+  @media (min-width:560px){ .amens{grid-template-columns:1fr 1fr;gap:32px} }
+  .amens h4{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink3);font-weight:600;margin-bottom:10px}
+  .amens ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+  .amens li{font-size:13.8px;line-height:1.5;padding-left:18px;position:relative;color:var(--ink)}
+  .amens .yes li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent2);font-size:12px}
+  .amens .no li{color:var(--ink3)}
+  .amens .no li::before{content:"–";position:absolute;left:2px;top:0;color:var(--ink3)}
+
+  /* ---------- floor plan ---------- */
+  .plan{margin:34px 0 0;padding:0}
+  .plan svg{width:100%;height:auto;max-width:440px}
+  .plan figcaption{font-size:11px;letter-spacing:.06em;color:var(--ink3);margin-top:10px;line-height:1.55}
+
+  /* Daeheung — simple sketch plan */
+  .dp .wall{stroke:var(--ink);stroke-width:1.6;fill:none;stroke-linecap:square;opacity:.8}
+  .dp .curtain{stroke:var(--clay);stroke-width:1;stroke-dasharray:4 3.5;fill:none}
+  .dp .win{stroke:var(--clay);stroke-width:2.4;fill:none;stroke-linecap:butt}
+  .dp text{font-family:Pretendard,system-ui,sans-serif;font-size:7.4px;letter-spacing:.1em;fill:var(--ink3)}
+  .dp .door{stroke:var(--ink2);stroke-width:1.1;fill:none;opacity:.75}
+  .dp .fl1{fill:var(--plan-f1);stroke:none}
+  .dp .fl2{fill:var(--plan-f2);stroke:none}
+  .dp .fl3{fill:var(--plan-f3);stroke:none}
+  .dp .fl4{fill:var(--plan-f4);stroke:none}
+  .dp text.sub{font-size:6.2px;letter-spacing:.08em}
+  .dp text.dim{font-size:6.4px;fill:var(--ink3);letter-spacing:.06em}
+
+  /* Mangwon — measured plan */
+  .mp .wall{fill:var(--ink);stroke:none;opacity:.85}
+  .mp .f1{fill:var(--plan-f1)}
+  .mp .f2{fill:var(--plan-f2)}
+  .mp .f3{fill:var(--plan-f3)}
+  .mp .f4{fill:var(--plan-f4)}
+  .mp .furn{fill:none;stroke:var(--ink3);stroke-width:.9;opacity:.95}
+  .mp .fixture{fill:none;stroke:var(--ink3);stroke-width:.65}
+  .mp .bed{fill:var(--surface);stroke:var(--ink2);stroke-width:1.1}
+  .mp .pillow{fill:var(--card2);stroke:var(--ink3);stroke-width:.6}
+  .mp .duvet{stroke:var(--line);stroke-width:1.3;fill:none}
+  .mp .thin{stroke:var(--ink3);stroke-width:.6;fill:none;opacity:.65}
+  .mp .dot{fill:var(--ink3);stroke:none}
+  .mp .faucet{fill:none;stroke:var(--ink3);stroke-width:.7}
+  .mp .swing{fill:none;stroke:var(--clay);stroke-width:.8;opacity:.9}
+  .mp .leaf{stroke:var(--ink2);stroke-width:1.1;fill:none;stroke-linecap:round}
+  .mp .step{stroke:var(--ink3);stroke-width:.7;stroke-dasharray:2 2;opacity:.65}
+  .mp .win-gap{stroke:var(--paper);stroke-width:3.4}
+  .mp .win{stroke:var(--clay);stroke-width:.55;opacity:.9}
+  .mp .dim{stroke:var(--ink3);stroke-width:.5;opacity:.7}
+  .mp .dim-tick{stroke:var(--ink3);stroke-width:.5;opacity:.7}
+  .mp text{font-family:Pretendard,system-ui,sans-serif;fill:var(--ink2);letter-spacing:.05em}
+  .mp text.fname{font-weight:600;letter-spacing:.12em;fill:var(--ink)}
+  .mp text.sub{fill:var(--ink3)}
+  .mp text.flabel{fill:var(--ink3);letter-spacing:.02em}
+  .mp text.dim-t{fill:var(--ink3);letter-spacing:.02em}
+  .mp text.note{fill:var(--ink3);letter-spacing:.06em;opacity:.9}
+
+  /* ---------- photo album ---------- */
+  .album{margin:0 0 26px}
+  .album-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px}
+  .album-head .sec-h{margin:0;flex:1 1 auto;min-width:0}
+  .album-count{margin:0;font-size:11px;letter-spacing:.14em;color:var(--ink3);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .album-count b{color:var(--ink);font-weight:600}
+  .strip{
+    display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;position:relative;
+    scroll-snap-type:x mandatory;scroll-padding:0 20px;
+    margin:0 -20px;padding:1px 20px 8px;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  }
+  @media (min-width:760px){ .strip{margin:0 -40px;padding:1px 40px 8px;scroll-padding:0 40px} }
+  .strip::-webkit-scrollbar{display:none}
+  .shot{
+    -webkit-appearance:none;appearance:none;padding:0;margin:0;cursor:zoom-in;
+    flex:0 0 auto;width:min(87vw,560px);aspect-ratio:4/3;min-width:0;
+    border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);
+    scroll-snap-align:start;box-shadow:var(--shadow);
+    transition:border-color .18s;
+  }
+  @media (min-width:760px){ .shot{width:min(45vw,640px);aspect-ratio:16/10} }
+  .shot:hover{border-color:var(--accent2)}
+  .shot img{display:block;width:100%;height:100%;object-fit:cover}
+  .album-foot{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;margin-top:2px}
+  .arrow{
+    -webkit-appearance:none;appearance:none;font:inherit;font-size:14px;line-height:1;
+    width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink2);
+    cursor:pointer;display:flex;align-items:center;justify-content:center;
+    transition:border-color .16s,color .16s;
+  }
+  .arrow:hover{border-color:var(--accent2);color:var(--ink)}
+  .arrow[disabled]{opacity:.35;cursor:default}
+  .album-cap{margin:0;font-size:12.5px;line-height:1.45;color:var(--ink2);text-align:center;
+    overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .album-track{height:2px;background:var(--line2);border-radius:2px;margin-top:12px;overflow:hidden}
+  .album-track i{display:block;height:100%;background:var(--accent2);border-radius:2px;transition:width .2s}
+
+  /* lightbox */
+  .lb{
+    position:fixed;inset:0;z-index:80;display:flex;flex-direction:column;
+    background:rgba(20,13,8,.94);backdrop-filter:blur(3px);
+    padding:calc(14px + env(safe-area-inset-top)) 12px calc(18px + env(safe-area-inset-bottom));
+  }
+  .lb-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#F7EFE4}
+  .lb-count{font-size:11.5px;letter-spacing:.16em;font-variant-numeric:tabular-nums;opacity:.85}
+  .lb-close{
+    -webkit-appearance:none;appearance:none;background:none;border:0;color:#F7EFE4;font-size:20px;line-height:1;
+    cursor:pointer;padding:6px 4px;opacity:.9;
+  }
+  .lb-stage{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;position:relative}
+  .lb-stage img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:8px}
+  .lb-nav{
+    position:absolute;top:50%;transform:translateY(-50%);
+    -webkit-appearance:none;appearance:none;width:40px;height:40px;border-radius:50%;
+    border:1px solid rgba(247,239,228,.35);background:rgba(20,13,8,.45);color:#F7EFE4;
+    font-size:15px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  }
+  .lb-nav:hover{background:rgba(20,13,8,.7)}
+  .lb-nav.prev{left:2px}
+  .lb-nav.next{right:2px}
+  .lb-cap{margin:10px auto 0;max-width:46ch;text-align:center;font-size:12.5px;line-height:1.5;color:rgba(247,239,228,.8)}
+
+  /* ---------- rate card ---------- */
+  .rate{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+    padding:22px 20px 20px;box-shadow:var(--shadow);position:relative;
+  }
+  @media (min-width:980px){ .rate{position:sticky;top:28px} }
+  .rate-head{padding-right:86px;min-height:54px}
+  .rate-head h3{font-size:23px;line-height:1.2;letter-spacing:-.01em;margin-top:8px}
+  .stamp{
+    position:absolute;top:16px;right:14px;width:68px;height:68px;border-radius:50%;
+    border:1px solid var(--accent2);color:var(--accent2);display:flex;flex-direction:column;align-items:center;justify-content:center;
+    transform:rotate(-9deg);opacity:.95;text-align:center;line-height:1;background:var(--paper);
+  }
+  .stamp b{font-family:Hahmlet,Georgia,serif;font-size:20px;font-weight:500;letter-spacing:-.02em}
+  .stamp span{font-size:6.6px;letter-spacing:.13em;text-transform:uppercase;margin-top:3px;max-width:54px}
+
+  .lead-price{margin-top:14px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+  .lead-price .now{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+  .lead-price .now b{
+    font-family:Hahmlet,Georgia,serif;font-size:31px;font-weight:500;letter-spacing:-.02em;
+    font-variant-numeric:tabular-nums;line-height:1.1;
+  }
+  .lead-price .now span{font-size:11.5px;color:var(--ink3)}
+  .lead-price .was{font-size:12.5px;color:var(--ink3);margin-top:3px}
+  .lead-price .was s{text-decoration:line-through;text-decoration-thickness:1px}
+  .badge-special{
+    display:inline-block;margin-top:9px;font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:600;
+    color:var(--clay);background:var(--accent-soft);border:1px solid #EFE1D2;border-radius:999px;padding:4px 10px;
+    font-variant-numeric:tabular-nums;
+  }
+
+  .dates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+  .dates label{display:grid;gap:4px;min-width:0}
+  .dates label span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+  input[type="date"]{
+    font:inherit;font-size:14.5px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line);
+    border-radius:0;padding:5px 0;width:100%;min-width:0;-webkit-appearance:none;appearance:none;
+  }
+  input[type="date"]:focus{outline:none;border-bottom-color:var(--accent);box-shadow:0 1px 0 0 var(--accent)}
+  input[type="date"]::-webkit-calendar-picker-indicator{opacity:.45;cursor:pointer}
+
+  /* ---------- availability calendar ---------- */
+  .cal{
+    margin-top:16px;padding:10px 9px 11px;border:1px solid var(--line);border-radius:12px;background:var(--paper);
+  }
+  .cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+  .cal-title{
+    flex:1 1 auto;min-width:0;text-align:center;font-family:Hahmlet,Georgia,serif;font-size:15px;line-height:1.2;letter-spacing:-.005em;
+  }
+  .cal-nav{
+    -webkit-appearance:none;appearance:none;font:inherit;font-size:14px;line-height:1;
+    width:30px;height:30px;flex:0 0 auto;border-radius:50%;border:1px solid var(--line);background:var(--surface);
+    color:var(--ink2);cursor:pointer;display:flex;align-items:center;justify-content:center;
+    transition:border-color .15s,color .15s;
+  }
+  .cal-nav:hover:not([disabled]){border-color:var(--accent2);color:var(--ink)}
+  .cal-nav[disabled]{opacity:.3;cursor:default}
+  .cal-dow{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;margin-bottom:3px}
+  .cal-dow span{text-align:center;font-size:9px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+  .cal-day{
+    position:relative;min-width:0;padding:0;aspect-ratio:1 / 1;
+    display:flex;align-items:center;justify-content:center;
+    font:inherit;font-size:12.5px;line-height:1;font-variant-numeric:tabular-nums;
+    color:var(--ink);background:var(--surface);border:1px solid transparent;border-radius:8px;
+    -webkit-appearance:none;appearance:none;cursor:pointer;
+  }
+  .cal-day .dn{position:relative;z-index:1}
+  button.cal-day:hover{border-color:var(--accent2)}
+  .cal-day.is-void{background:none;pointer-events:none;cursor:default}
+  .cal-day.is-booked{
+    background:#F5F2EC;color:var(--ink3);cursor:not-allowed;
+    text-decoration:line-through;text-decoration-thickness:1px;
+  }
+  .cal-day.is-booked::before{
+    content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+    background:repeating-linear-gradient(-45deg,var(--hatch) 0 1.1px,transparent 1.1px 5.5px);opacity:.55;
+  }
+  .cal-day.is-sel{background:var(--band);color:var(--ink)}
+  .cal-day.is-start,.cal-day.is-end{background:var(--btn);color:var(--btn-ink);border-color:var(--btn);font-weight:600}
+  .cal-day.is-start:hover,.cal-day.is-end:hover{border-color:var(--btn)}
+  .cal-note{
+    margin:9px 2px 0;min-height:1.45em;font-size:11.5px;line-height:1.45;color:var(--ink2);font-variant-numeric:tabular-nums;
+  }
+  .cal-key{list-style:none;display:flex;flex-wrap:wrap;gap:4px 12px;margin:8px 2px 0;padding:0}
+  .cal-key li{display:flex;align-items:center;gap:5px;font-size:10px;letter-spacing:.04em;color:var(--ink3)}
+  .cal-key i{display:block;flex:0 0 auto;width:11px;height:11px;border-radius:3px;border:1px solid var(--line);background:var(--surface)}
+  .cal-key .k-booked{
+    background:#F5F2EC;
+    background-image:repeating-linear-gradient(-45deg,var(--hatch) 0 1px,transparent 1px 4.5px);
+  }
+  .cal-key .k-sel{background:var(--btn);border-color:var(--btn)}
+  .dates-cap{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);font-weight:600;margin:14px 0 0}
+
+  .quick{margin-top:16px}
+  .quick .cap{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);font-weight:600;margin-bottom:7px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chips button{
+    -webkit-appearance:none;appearance:none;font:inherit;font-size:12.5px;line-height:1;padding:7px 10px;cursor:pointer;
+    border:1px solid var(--line);background:var(--paper);color:var(--ink2);border-radius:999px;font-variant-numeric:tabular-nums;
+    transition:border-color .15s,color .15s,background .15s;
+  }
+  .chips button:hover{border-color:var(--accent2);color:var(--ink)}
+  .chips button[aria-pressed="true"]{background:var(--btn);border-color:var(--btn);color:var(--btn-ink)}
+
+  .warn{
+    margin-top:14px;font-size:12.5px;line-height:1.5;color:var(--clay);
+    border-left:2px solid var(--clay);padding:2px 0 2px 10px;
+  }
+
+  .rows{margin-top:16px;border-top:1px solid var(--line)}
+  .row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+  .row .k{color:var(--ink2);min-width:0}
+  .row .v{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .row.disc{color:var(--ink2)}
+  .row.disc .v{color:var(--clay);font-weight:600}
+  .row.note .k{color:var(--ink3);font-size:12.5px}
+
+  .total{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:16px}
+  .total .lbl{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+  .total b{font-family:Hahmlet,Georgia,serif;font-size:29px;font-weight:500;letter-spacing:-.015em;font-variant-numeric:tabular-nums;line-height:1}
+  .perm{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--ink3);margin-top:7px}
+  .perm .v{font-variant-numeric:tabular-nums}
+  .dep{
+    margin-top:15px;padding:12px 13px;border:1px dashed var(--accent2);border-radius:10px;background:var(--paper);
+  }
+  .dep .top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:13px;color:var(--ink2)}
+  .dep .top b{font-size:14.5px;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+  .dep p{font-size:11.5px;line-height:1.5;color:var(--ink3);margin-top:3px}
+  .saving{font-size:11.5px;line-height:1.5;color:var(--clay);margin-top:10px}
+  .fine{font-size:11.5px;line-height:1.55;color:var(--ink3);margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+  .fine b{color:var(--ink2);font-weight:600}
+  .rate .go{
+    display:block;width:100%;margin-top:16px;text-align:center;text-decoration:none;
+    background:var(--btn);color:var(--btn-ink);border-radius:10px;padding:13px 16px;font-size:14px;letter-spacing:.01em;
+    transition:filter .18s;
+  }
+  .rate .go:hover{filter:brightness(.92)}
+
+  /* ---------- booking ---------- */
+  .booking{margin-top:76px;padding-top:36px;border-top:1px solid var(--line);scroll-margin-top:16px}
+  .booking-grid{display:grid;gap:40px}
+  @media (min-width:980px){ .booking-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:64px;align-items:start} }
+  .booking h2{font-size:clamp(28px,6.4vw,38px);line-height:1.12;letter-spacing:-.02em;margin-top:14px}
+
+  .steps{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0}
+  .steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line2)}
+  .steps li:first-child{border-top:0;padding-top:0}
+  .steps .n{font-family:Hahmlet,Georgia,serif;font-size:17px;color:var(--clay);line-height:1.35;font-variant-numeric:lining-nums}
+  .steps b{display:block;font-size:14.5px;font-weight:600}
+  .steps span{display:block;color:var(--ink2);font-size:14px;line-height:1.6;margin-top:2px}
+
+  .pay-title{margin-top:38px}
+  .pays{display:grid;gap:10px;margin-top:14px}
+  .pays.bad .pay{border-color:var(--clay)}
+  .pay{
+    -webkit-appearance:none;appearance:none;font:inherit;text-align:left;cursor:pointer;width:100%;
+    display:grid;grid-template-columns:20px minmax(0,1fr);gap:12px;align-items:start;
+    padding:14px 15px;border:1px solid var(--line);border-radius:11px;background:var(--surface);color:var(--ink);
+    transition:border-color .16s, background .16s;
+  }
+  .pay:hover{border-color:var(--accent2)}
+  .pay[aria-checked="true"]{border-color:var(--accent);background:var(--card)}
+  .pay .dot{
+    width:15px;height:15px;border-radius:50%;border:1px solid var(--ink3);margin-top:3px;position:relative;flex:0 0 auto;
+  }
+  .pay[aria-checked="true"] .dot{border-color:var(--accent)}
+  .pay[aria-checked="true"] .dot::after{
+    content:"";position:absolute;inset:2.5px;border-radius:50%;background:var(--accent);
+  }
+  .pay .nm{font-size:14.5px;font-weight:600;display:block;line-height:1.4}
+  .pay .tag{display:block;font-size:13px;color:var(--ink2);line-height:1.5;margin-top:2px}
+  .pay .detail{display:none;margin-top:8px;font-size:12.5px;line-height:1.55;color:var(--ink3);letter-spacing:.01em;font-variant-numeric:tabular-nums}
+  .pay .detail-note{display:block;margin-top:4px;font-size:11.5px;line-height:1.5;color:var(--ink3);letter-spacing:0}
+  .pay .fee{display:block;margin-top:6px;font-size:11.5px;line-height:1.5;color:var(--clay);letter-spacing:0}
+  .pay .detail .dline{display:grid;grid-template-columns:54px minmax(0,1fr);gap:8px;line-height:1.6}
+  .pay .detail .dk{font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);padding-top:2px}
+  .pay .detail .nowrap{white-space:nowrap}
+  .pay[aria-checked="true"] .detail{display:block}
+  .pay .detail em{
+    font-style:normal;border-bottom:1px dashed var(--ink3);padding-bottom:1px;
+  }
+  .paylink{
+    margin-top:10px;padding:11px 13px;border:1px dashed var(--accent2);border-radius:10px;
+    background:var(--surface);font-size:12.5px;line-height:1.6;color:var(--ink2);
+  }
+  .paylink a{
+    color:var(--ink);font-weight:600;text-decoration:none;white-space:nowrap;
+    border-bottom:1px solid var(--accent);padding-bottom:1px;
+  }
+  .paylink a:hover{border-bottom-color:var(--ink)}
+  .paylink .note{display:block;margin-top:3px;font-size:11.5px;line-height:1.5;color:var(--ink3)}
+
+  .formcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px 20px;box-shadow:var(--shadow)}
+  @media (min-width:560px){ .formcard{padding:28px 26px} }
+  .stayline{
+    display:grid;gap:2px;padding:12px 0 16px;border-bottom:1px solid var(--line);margin-bottom:20px;
+  }
+  .stayline .h{font-family:Hahmlet,Georgia,serif;font-size:19px;line-height:1.3;letter-spacing:-.01em}
+  .stayline .d{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}
+  .stayline .t{font-size:13px;color:var(--ink3);font-variant-numeric:tabular-nums}
+  .stayline .t b{color:var(--ink);font-weight:600}
+  .stayline .dep-note{font-size:11.5px;color:var(--ink3);margin-top:4px;line-height:1.45}
+
+  form{display:grid;gap:15px}
+  .field{display:grid;gap:6px;min-width:0}
+  .field > label,.glabel{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);font-weight:600}
+  .two{display:grid;gap:15px}
+  @media (min-width:480px){ .two{grid-template-columns:1fr 1fr} }
+  select{padding-right:34px}
+  input[type="text"],input[type="email"],select,textarea{
+    font:inherit;font-size:15px;color:var(--ink);background:var(--paper);border:1px solid var(--line);
+    border-radius:9px;padding:11px 13px;width:100%;min-width:0;
+  }
+  select{-webkit-appearance:auto;appearance:auto}
+  textarea{resize:vertical;min-height:74px;line-height:1.55}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--card2)}
+  .field.bad input,.field.bad select{border-color:var(--clay)}
+  .err{font-size:12px;color:var(--clay);min-height:0}
+  .check{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;align-items:start;font-size:13.5px;line-height:1.55;color:var(--ink2)}
+  .check input{margin:2px 0 0;width:17px;height:17px;accent-color:var(--accent)}
+  .check.bad{color:var(--clay)}
+  .submit{
+    -webkit-appearance:none;appearance:none;font:inherit;font-size:15px;cursor:pointer;
+    background:var(--btn);color:var(--btn-ink);border:0;border-radius:10px;padding:14px 18px;margin-top:4px;
+    letter-spacing:.01em;transition:filter .18s;
+  }
+  .submit:hover{filter:brightness(.92)}
+  .formnote{font-size:11.5px;color:var(--ink3);line-height:1.55;margin-top:2px}
+  .notice{
+    font-size:13px;line-height:1.5;color:var(--clay);border-left:2px solid var(--clay);
+    padding:2px 0 2px 10px;margin-bottom:4px;
+  }
+
+  /* success */
+  .success h3{font-size:26px;line-height:1.2;letter-spacing:-.01em}
+  .success p{font-size:14px;color:var(--ink2);margin-top:10px;line-height:1.65}
+  .success p b{color:var(--ink);font-weight:600}
+  .receipt{
+    margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:14px;
+    font-family:"JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;font-size:11.5px;line-height:1.72;
+    white-space:pre-wrap;word-break:break-word;color:var(--ink);max-height:340px;overflow:auto;
+    -webkit-user-select:all;user-select:all;
+  }
+  .success-actions{display:grid;gap:9px;margin-top:16px}
+  @media (min-width:480px){ .success-actions{grid-template-columns:1fr auto} }
+  .btn{
+    -webkit-appearance:none;appearance:none;font:inherit;font-size:14px;cursor:pointer;
+    border:1px solid var(--btn);background:var(--btn);color:var(--btn-ink);border-radius:9px;padding:12px 16px;
+    transition:filter .18s,border-color .18s;
+  }
+  .btn:hover{filter:brightness(.92)}
+  .btn.ghost{background:transparent;color:var(--ink2);border-color:var(--line)}
+  .btn.ghost:hover{color:var(--ink);border-color:var(--accent2);background:transparent;filter:none}
+  .copied{font-size:12px;color:var(--clay);min-height:16px;margin-top:6px}
+
+  /* ---------- footer ---------- */
+  footer{margin-top:80px;padding-top:26px;border-top:1px solid var(--line);display:grid;gap:10px}
+  footer .mark{color:var(--ink2)}
+  footer p{font-size:13px;color:var(--ink2);line-height:1.6}
+  footer .contact{font-size:13.5px;color:var(--ink)}
+  footer .contact b{font-weight:600}
+  footer .legal{font-size:11px;color:var(--ink3);line-height:1.6;margin-top:6px}
+
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important;animation:none !important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="mark">A little home</div>
+    <a class="top-link" href="#booking">Book direct</a>
+  </header>
+
+  <section class="hero">
+    <p class="eyebrow">Mangwon &amp; Daeheung · Mapo-gu, Seoul</p>
+    <h1>A little home</h1>
+    <p class="sub">Stay awhile in Seoul — live comfortably, just like home. 🏠🌿</p>
+  </section>
+
+  <nav class="switch" role="tablist" aria-label="Choose a home">
+    <button role="tab" id="tab-mangwon" aria-controls="p-mangwon" aria-selected="true" data-home-tab="mangwon">
+      <span class="num">01</span>
+      <span class="nm">Mangwon</span>
+    </button>
+    <button role="tab" id="tab-daeheung" aria-controls="p-daeheung" aria-selected="false" data-home-tab="daeheung">
+      <span class="num">02</span>
+      <span class="nm">Daeheung</span>
+    </button>
+  </nav>
+
+  <main>
+    <!-- ================= MANGWON ================= -->
+    <article class="panel" id="p-mangwon" role="tabpanel" aria-labelledby="tab-mangwon">
+      <section class="album" data-album aria-label="Photos of the Mangwon home">
+          <div class="album-head">
+            <div class="sec-h"><span>Photos · 15</span></div>
+            <p class="album-count"><b data-count>1</b> / 15</p>
+          </div>
+          <div class="strip" data-strip>
+            <button type="button" class="shot" data-i="0" data-cap="Queen room — bed, round table, hanger rail" aria-label="Open photo 1 of 15: Queen room — bed, round table, hanger rail">
+              <img src="photos/mangwon/01.jpg" width="1100" height="620" alt="Queen room — bed, round table, hanger rail" loading="eager" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="1" data-cap="Queen room — the other corner" aria-label="Open photo 2 of 15: Queen room — the other corner">
+              <img src="photos/mangwon/02.jpg" width="1100" height="621" alt="Queen room — the other corner" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="2" data-cap="Bar table and the Queen room door" aria-label="Open photo 3 of 15: Bar table and the Queen room door">
+              <img src="photos/mangwon/03.jpg" width="941" height="1672" alt="Bar table and the Queen room door" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="3" data-cap="Entrance and bar table" aria-label="Open photo 4 of 15: Entrance and bar table">
+              <img src="photos/mangwon/04.jpg" width="1100" height="619" alt="Entrance and bar table" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="4" data-cap="Kitchen and bar table" aria-label="Open photo 5 of 15: Kitchen and bar table">
+              <img src="photos/mangwon/05.jpg" width="941" height="1672" alt="Kitchen and bar table" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="5" data-cap="Kitchen — sink, fridge, microwave" aria-label="Open photo 6 of 15: Kitchen — sink, fridge, microwave">
+              <img src="photos/mangwon/06.jpg" width="1100" height="620" alt="Kitchen — sink, fridge, microwave" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="6" data-cap="Small room — doorway and wardrobe" aria-label="Open photo 7 of 15: Small room — doorway and wardrobe">
+              <img src="photos/mangwon/07.jpg" width="941" height="1672" alt="Small room — doorway and wardrobe" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="7" data-cap="Small room — super single bed" aria-label="Open photo 8 of 15: Small room — super single bed">
+              <img src="photos/mangwon/08.jpg" width="1100" height="620" alt="Small room — super single bed" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="8" data-cap="Bedside lamp and diffuser" aria-label="Open photo 9 of 15: Bedside lamp and diffuser">
+              <img src="photos/mangwon/09.jpg" width="941" height="1671" alt="Bedside lamp and diffuser" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="9" data-cap="Bathroom and washing machine" aria-label="Open photo 10 of 15: Bathroom and washing machine">
+              <img src="photos/mangwon/10.jpg" width="1100" height="621" alt="Bathroom and washing machine" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="10" data-cap="Illy coffee machine, rice cooker, microwave" aria-label="Open photo 11 of 15: Illy coffee machine, rice cooker, microwave">
+              <img src="photos/mangwon/11.jpg" width="941" height="1672" alt="Illy coffee machine, rice cooker, microwave" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="11" data-cap="Induction hob and electric kettle" aria-label="Open photo 12 of 15: Induction hob and electric kettle">
+              <img src="photos/mangwon/12.jpg" width="941" height="1672" alt="Induction hob and electric kettle" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="12" data-cap="Mugs, wine glasses, plates" aria-label="Open photo 13 of 15: Mugs, wine glasses, plates">
+              <img src="photos/mangwon/13.jpg" width="1100" height="619" alt="Mugs, wine glasses, plates" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="13" data-cap="Cutlery, knives, scissors" aria-label="Open photo 14 of 15: Cutlery, knives, scissors">
+              <img src="photos/mangwon/14.jpg" width="941" height="1672" alt="Cutlery, knives, scissors" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="14" data-cap="Recycling bags under the sink" aria-label="Open photo 15 of 15: Recycling bags under the sink">
+              <img src="photos/mangwon/15.jpg" width="941" height="1672" alt="Recycling bags under the sink" loading="lazy" decoding="async">
+            </button>
+          </div>
+          <div class="album-foot">
+            <button type="button" class="arrow" data-prev aria-label="Previous photo">&#8592;</button>
+            <p class="album-cap" data-caption>Queen room — bed, round table, hanger rail</p>
+            <button type="button" class="arrow" data-next aria-label="Next photo">&#8594;</button>
+          </div>
+          <div class="album-track" aria-hidden="true"><i data-progress style="width:6.67%"></i></div>
+        </section>
+
+        <header class="p-head">
+          <p class="eyebrow">01 — Mangwon-dong</p>
+          <h2>A little home<br>in Mangwon</h2>
+          <p class="ko">망원의 작은 집 · 49 Donggyo-ro 3-gil</p>
+          <p class="lede">A low, quiet house between the morning market and the river. Two bedrooms under one roof — a queen bed in one, a super single in the other, each with its own door — so two friends can share a month without sharing a room.</p>
+        </header>
+
+      <div class="p-body">
+
+        <ul class="figures fig-plan">
+          <li><b>2</b><span>bedrooms each</span></li>
+          <li><b>2</b><span>base guests, more on request</span></li>
+          <li><b>₩1.6m</b><span>per 30 nights, from</span></li>
+        </ul>
+
+        <figure class="plan">
+          <svg class="mp" viewBox="0 0 297 210" role="img" aria-label="Floor plan of the Mangwon home: the entrance at the top opens straight onto the kitchen on the left and into a hallway that runs down past bedroom 1 to the bathroom, with bedroom 2, the queen room, across the right">
+            <!-- outer walls -->
+            <rect class="wall" x="18.4" y="10.4" width="104.8" height="3.2"/>
+            <rect class="wall" x="149.2" y="10.4" width="14.0" height="3.2"/>
+            <rect class="wall" x="160.0" y="13.6" width="3.2" height="49.2"/>
+            <rect class="wall" x="160.0" y="62.8" width="121.6" height="3.2"/>
+            <rect class="wall" x="278.4" y="62.8" width="3.2" height="138.8"/>
+            <rect class="wall" x="18.4" y="198.4" width="263.2" height="3.2"/>
+            <rect class="wall" x="18.4" y="10.4" width="3.2" height="191.2"/>
+            <!-- inside walls: kitchen open to the entrance, hallway, bedroom 1, bathroom -->
+            <rect class="wall" x="109.6" y="58.8" width="2.4" height="139.6"/>
+            <rect class="wall" x="21.6" y="110.8" width="44.0" height="2.4"/>
+            <rect class="wall" x="97.6" y="110.8" width="12.0" height="2.4"/>
+            <rect class="wall" x="112.0" y="124.0" width="2.4" height="2.4"/>
+            <rect class="wall" x="142.4" y="124.0" width="17.6" height="2.4"/>
+            <rect class="wall" x="160.0" y="66.0" width="3.2" height="26.4"/>
+            <rect class="wall" x="160.0" y="122.4" width="3.2" height="76.0"/>
+            <!-- floors -->
+            <rect class="f1" x="21.6" y="13.6" width="88.0" height="97.2"/>
+            <rect class="f2" x="21.6" y="113.2" width="88.0" height="85.2"/>
+            <rect class="f3" x="112.0" y="13.6" width="48.0" height="110.4"/>
+            <rect class="f4" x="112.0" y="126.4" width="48.0" height="72.0"/>
+            <rect class="f1" x="163.2" y="66.0" width="115.2" height="132.4"/>
+            <!-- windows -->
+            <line class="win-gap" x1="34.4" y1="200.0" x2="82.4" y2="200.0"/>
+            <line class="win" x1="34.4" y1="198.76" x2="82.4" y2="198.76"/>
+            <line class="win" x1="34.4" y1="199.64" x2="82.4" y2="199.64"/>
+            <line class="win-gap" x1="180.4" y1="64.4" x2="230.4" y2="64.4"/>
+            <line class="win" x1="180.4" y1="63.16" x2="230.4" y2="63.16"/>
+            <line class="win" x1="180.4" y1="64.04" x2="230.4" y2="64.04"/>
+            <line class="win-gap" x1="20.0" y1="32.4" x2="20.0" y2="84.4"/>
+            <line class="win" x1="18.76" y1="32.4" x2="18.76" y2="84.4"/>
+            <line class="win" x1="19.64" y1="32.4" x2="19.64" y2="84.4"/>
+            <line class="win-gap" x1="20.0" y1="128.4" x2="20.0" y2="178.4"/>
+            <line class="win" x1="18.76" y1="128.4" x2="18.76" y2="178.4"/>
+            <line class="win" x1="19.64" y1="128.4" x2="19.64" y2="178.4"/>
+            <line class="win-gap" x1="280.0" y1="90.4" x2="280.0" y2="138.4"/>
+            <line class="win" x1="278.76" y1="90.4" x2="278.76" y2="138.4"/>
+            <line class="win" x1="279.64" y1="90.4" x2="279.64" y2="138.4"/>
+            <!-- doors -->
+            <polyline class="swing" points="149.2,13.6 149.14,15.3 148.98,16.99 148.7,18.67 148.31,20.33 147.82,21.96 147.22,23.55 146.52,25.1 145.72,26.6 144.82,28.04 143.83,29.43 142.75,30.74 141.58,31.98 140.34,33.15 139.03,34.23 137.64,35.22 136.2,36.12 134.7,36.92 133.15,37.62 131.56,38.22 129.93,38.71 128.27,39.1 126.59,39.38 124.9,39.54 123.2,39.6"/>
+            <line class="leaf" x1="123.2" y1="13.6" x2="123.2" y2="39.6"/>
+            <polyline class="swing" points="65.6,113.2 65.67,115.29 65.87,117.38 66.21,119.44 66.69,121.48 67.3,123.49 68.04,125.45 68.9,127.35 69.89,129.2 70.99,130.98 72.21,132.68 73.54,134.3 74.97,135.83 76.5,137.26 78.12,138.59 79.82,139.81 81.6,140.91 83.45,141.9 85.35,142.76 87.31,143.5 89.32,144.11 91.36,144.59 93.42,144.93 95.51,145.13 97.6,145.2"/>
+            <line class="leaf" x1="97.6" y1="113.2" x2="97.6" y2="145.2"/>
+            <polyline class="swing" points="142.4,126.4 142.34,128.23 142.16,130.05 141.86,131.86 141.45,133.65 140.91,135.4 140.27,137.12 139.51,138.78 138.65,140.4 137.68,141.96 136.61,143.45 135.45,144.86 134.2,146.2 132.86,147.45 131.45,148.61 129.96,149.68 128.4,150.65 126.78,151.51 125.12,152.27 123.4,152.91 121.65,153.45 119.86,153.86 118.05,154.16 116.23,154.34 114.4,154.4"/>
+            <line class="leaf" x1="114.4" y1="126.4" x2="114.4" y2="154.4"/>
+            <polyline class="swing" points="163.2,92.4 165.16,92.46 167.12,92.66 169.05,92.98 170.96,93.42 172.84,93.99 174.68,94.68 176.47,95.49 178.2,96.42 179.87,97.46 181.46,98.6 182.98,99.84 184.41,101.19 185.76,102.62 187.0,104.14 188.14,105.73 189.18,107.4 190.11,109.13 190.92,110.92 191.61,112.76 192.18,114.64 192.62,116.55 192.94,118.48 193.14,120.44 193.2,122.4"/>
+            <line class="leaf" x1="163.2" y1="122.4" x2="193.2" y2="122.4"/>
+            <!-- rooms -->
+            <text class="fname" x="136.0" y="52.0" text-anchor="middle" font-size="6.2">Entrance</text>
+            <text class="fname" x="63.2" y="66.0" text-anchor="middle" font-size="7.4">Kitchen</text>
+            <text class="fname" x="136.0" y="82.0" text-anchor="middle" font-size="6.4">Hallway</text>
+            <text class="fname" x="65.6" y="152.0" text-anchor="middle" font-size="7.0">Bedroom 1</text>
+            <text class="sub" x="65.6" y="162.4" text-anchor="middle" font-size="5.4">Super single</text>
+            <text class="fname" x="137.2" y="172.0" text-anchor="middle" font-size="5.8">Bathroom</text>
+            <text class="fname" x="220.8" y="128.0" text-anchor="middle" font-size="7.4">Bedroom 2</text>
+            <text class="sub" x="220.8" y="138.4" text-anchor="middle" font-size="5.4">Queen</text>
+          </svg>
+          <figcaption>Measured layout: the entrance opens straight onto the kitchen on one side and into the hallway on the other. Both bedrooms have their own doors; only the bathroom sits at the end of the hall.</figcaption>
+        </figure>
+
+        <section class="block">
+          <div class="sec-h"><span>What you get</span></div>
+          <ul class="hl">
+            <li><b>Two truly separate bedrooms</b><span>Each room has its own door: a queen bed in the Queen room, a super single bed in the small room. The desk and chair are in the Queen room — the small room is a bedroom, not a study.</span></li>
+            <li><b>Hotel-style bedding</b><span>Both beds are made up with hotel-style bedding, and each bed comes with four pillows — eight in total.</span></li>
+            <li><b>Ondol heating for a Seoul winter</b><span>Korean underfloor heating on a city-gas boiler, an electric blanket on each bed, and an English guide for the boiler, the door lock and recycling.</span></li>
+            <li><b>Ready for a work month</b><span>The home has its own Wi-Fi line, a desk and chair in the Queen bedroom, and a bar table with two chairs in the kitchen — two places to sit and work.</span></li>
+            <li><b>Stocked, so you can just arrive</b><span>Hotel-style bedding, towels, shampoo and body wash, toilet paper, laundry and dish soap, cookware and dishes are all here. Bring a suitcase and your toothbrush, not a starter kit.</span></li>
+            <li><b>River, market and park on foot</b><span>Hangang Park is 5 minutes down the street, Mangnidan-gil 6 minutes, Mangwon Market 10 minutes. Free parking in the building, first come.</span></li>
+          </ul>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>Getting here</span></div>
+          <ul class="walks">
+            <li><span class="to">Mangwon Station · Line 6</span><span class="dots"></span><span class="min">10 min walk</span></li>
+            <li><span class="to">Hangang Park</span><span class="dots"></span><span class="min">5 min walk</span></li>
+            <li><span class="to">Mangnidan-gil</span><span class="dots"></span><span class="min">6 min walk</span></li>
+            <li><span class="to">Mangwon Market</span><span class="dots"></span><span class="min">10 min walk</span></li>
+            <li><span class="to">Hapjeong Station · Lines 2, 6</span><span class="dots"></span><span class="min">4 min by taxi</span></li>
+            <li><span class="to">Incheon Airport · bus 6002 to Hapjeong, then Mapo 16 or a taxi</span><span class="dots"></span><span class="min">~75 min</span></li>
+          </ul>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>Long stays · free nights</span></div>
+          <ul class="tiers">
+            <li><span class="n">60 nights or more</span><span class="dots"></span><span class="g">2 nights free</span></li>
+            <li><span class="n">90 nights or more</span><span class="dots"></span><span class="g">4 nights free</span></li>
+            <li><span class="n">120 nights or more</span><span class="dots"></span><span class="g">6 nights free</span></li>
+            <li><span class="n">180 nights or more</span><span class="dots"></span><span class="g">8 nights free</span></li>
+            <li><span class="n">365 nights or more</span><span class="dots"></span><span class="g">10 nights free</span></li>
+          </ul>
+          <p class="tier-note">Free nights are taken off the rent — book 90 nights, pay for 86.</p>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>The house in numbers</span></div>
+          <dl class="facts">
+            <div><dt>Area</dt><dd>29 m²</dd></div>
+            <div><dt>Bedrooms</dt><dd>2, each with a door</dd></div>
+            <div><dt>Beds</dt><dd>1 queen + 1 super single</dd></div>
+            <div><dt>Beds made up</dt><dd>Hotel-style, 4 pillows each</dd></div>
+            <div><dt>Bathroom</dt><dd>1, private</dd></div>
+            <div><dt>Guests</dt><dd>Base 2 · extra on inquiry</dd></div>
+            <div><dt>Level</dt><dd>Semi-basement, 6 steps</dd></div>
+            <div><dt>Elevator</dt><dd>None</dd></div>
+            <div><dt>Parking</dt><dd>Free in the building, first come</dd></div>
+            <div><dt>Check-in / out</dt><dd>16:00 / 11:00</dd></div>
+            <div><dt>Entry</dt><dd>Self check-in, digital lock</dd></div>
+            <div><dt>Minimum stay</dt><dd>30 nights</dd></div>
+          </dl>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>In the home</span></div>
+          <div class="amens">
+            <div>
+              <h4>Included</h4>
+              <ul class="yes">
+                <li>Wi-Fi on its own line</li>
+                <li>Ondol heating and hot water</li>
+                <li>Electric blanket on each bed</li>
+                <li>Hotel-style bedding, 4 pillows per bed</li>
+                <li>Towels</li>
+                <li>Shampoo, treatment (conditioner) and body wash</li>
+                <li>Air conditioner</li>
+                <li>Desk and chair in the Queen bedroom (none in the small room)</li>
+                <li>Bar table and two chairs in the kitchen</li>
+                <li>Fridge, induction hob, rice cooker, coffee maker</li>
+                <li>Cookware, dishes, kettle</li>
+                <li>Washing machine and drying rack</li>
+                <li>Air purifier, dehumidifier, vacuum</li>
+                <li>Hairdryer, wardrobe, hangers</li>
+                <li>Toilet paper, soap, detergent</li>
+                <li>Free parking in the building</li>
+                <li>Digital door lock, exterior CCTV, fire extinguisher</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Not included</h4>
+              <ul class="no">
+                <li>TV</li>
+                <li>Clothes dryer</li>
+                <li>Toothpaste, toothbrush and personal hygiene items</li>
+                <li>Bathtub</li>
+                <li>Elevator</li>
+                <li>Cleaning during your stay</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>Prohibited · house rules</span></div>
+          <ul class="bans">
+            <li><span class="bx" aria-hidden="true">✕</span><span><b>No pets</b>No pets of any kind — bedding and ondol floors are kept pet-free for the next guest.</span></li>
+            <li><span class="bx" aria-hidden="true">✕</span><span><b>No smoking indoors</b>Not in the rooms, the bathroom or the stairwell down to the door.</span></li>
+            <li><span class="bx" aria-hidden="true">✕</span><span><b>No parties</b>A quiet residential street — a noise complaint can end your stay.</span></li>
+            <li><span class="bx" aria-hidden="true">✕</span><span><b>No outside visitors</b>Only the guests named on the booking stay overnight.</span></li>
+          </ul>
+          <p class="tier-note">All four sit in the one-page lease you sign before moving in.</p>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>Good to know</span></div>
+          <ul class="notes">
+            <li>The bathroom has a low ceiling, about 160 cm. Worth knowing before you book if you are tall.</li>
+            <li>It is a semi-basement flat: six steps down from the street, no elevator.</li>
+            <li>Towels, bedding, shampoo, treatment and body wash are here. Bring your own toothbrush and toothpaste.</li>
+            <li>Check-in from 16:00, check-out by 11:00. Self check-in with a digital door lock; the code and the English guide arrive before you land.</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="rate" data-rate="mangwon" aria-label="Rate calculator for the Mangwon home">
+        <div class="rate-head">
+          <p class="eyebrow">Direct booking</p>
+          <h3>Your monthly rate</h3>
+          <div class="stamp" aria-hidden="true"><b>0%</b><span>platform fee</span></div>
+        </div>
+
+        <div class="lead-price">
+          <p class="now"><b>₩1,600,000</b><span>/ 30 nights</span></p>
+          <p class="was">Regular <s>₩1,900,000</s></p>
+          <span class="badge-special">Grand opening · ₩300,000 off</span>
+        </div>
+
+        <div class="cal" data-cal>
+          <div class="cal-head">
+            <button type="button" class="cal-nav" data-cal-prev aria-label="Previous month">&#8249;</button>
+            <p class="cal-title" data-cal-title>January 2027</p>
+            <button type="button" class="cal-nav" data-cal-next aria-label="Next month">&#8250;</button>
+          </div>
+          <div class="cal-dow" aria-hidden="true">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+          </div>
+          <div class="cal-grid" data-cal-grid role="group" aria-label="Days of the month"></div>
+          <p class="cal-note" data-cal-note aria-live="polite"></p>
+          <ul class="cal-key">
+            <li><i class="k-booked" aria-hidden="true"></i>Booked</li>
+            <li><i class="k-avail" aria-hidden="true"></i>Available</li>
+            <li><i class="k-sel" aria-hidden="true"></i>Selected</li>
+          </ul>
+        </div>
+
+        <p class="dates-cap">Or type exact dates</p>
+        <div class="dates">
+          <label><span>Check-in</span><input type="date" data-in aria-label="Check-in date"></label>
+          <label><span>Check-out</span><input type="date" data-out aria-label="Check-out date"></label>
+        </div>
+
+        <div class="quick">
+          <p class="cap">Or pick a length</p>
+          <div class="chips" data-chips>
+            <button type="button" data-nights="30" aria-pressed="false">30n</button>
+            <button type="button" data-nights="60" aria-pressed="false">60n</button>
+            <button type="button" data-nights="90" aria-pressed="false">90n</button>
+            <button type="button" data-nights="120" aria-pressed="false">120n</button>
+            <button type="button" data-nights="180" aria-pressed="false">180n</button>
+            <button type="button" data-nights="365" aria-pressed="false">365n</button>
+          </div>
+        </div>
+
+        <p class="warn" data-warn hidden></p>
+
+        <div class="rows">
+          <div class="row"><span class="k" data-k-rent>Rent</span><span class="v" data-v-rent>—</span></div>
+          <div class="row"><span class="k" data-k-maint>Maintenance</span><span class="v" data-v-maint>—</span></div>
+          <div class="row"><span class="k">Cleaning · one-time</span><span class="v" data-v-clean>—</span></div>
+          <div class="row disc" data-row-disc hidden><span class="k" data-k-disc>Long stay</span><span class="v" data-v-disc>—</span></div>
+          <div class="row note" data-row-next hidden><span class="k" data-k-next></span><span class="v"></span></div>
+        </div>
+
+        <div class="total">
+          <span class="lbl">Total</span>
+          <b data-v-total>—</b>
+        </div>
+        <div class="perm"><span>Works out to</span><span class="v" data-v-per30>—</span></div>
+
+        <div class="dep">
+          <div class="top"><span>Deposit</span><b data-v-dep>₩1,000,000</b></div>
+          <p>Refundable, and not part of the total above. Paid when you book, or as set out in the lease, and returned after you move out.</p>
+        </div>
+
+        <p class="saving" data-v-saving></p>
+
+        <p class="fine"><b>Utilities included.</b> Electricity, water, gas and high-speed Wi-Fi are covered by the maintenance fee. Cleaning is charged once per stay.</p>
+        <a class="go" href="#booking">Request these dates</a>
+      </aside>
+    </article>
+
+    <!-- ================= DAEHEUNG ================= -->
+    <article class="panel" id="p-daeheung" role="tabpanel" aria-labelledby="tab-daeheung" hidden>
+      <section class="album" data-album aria-label="Photos of the Daeheung home">
+          <div class="album-head">
+            <div class="sec-h"><span>Photos · 12</span></div>
+            <p class="album-count"><b data-count>1</b> / 12</p>
+          </div>
+          <div class="strip" data-strip>
+            <button type="button" class="shot" data-i="0" data-cap="Queen room — bed, hanger rail, desk, mirror" aria-label="Open photo 1 of 12: Queen room — bed, hanger rail, desk, mirror">
+              <img src="photos/daeheung/01.jpg" width="1086" height="1448" alt="Queen room — bed, hanger rail, desk, mirror" loading="eager" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="1" data-cap="Queen room — desk, door and curtain" aria-label="Open photo 2 of 12: Queen room — desk, door and curtain">
+              <img src="photos/daeheung/02.jpg" width="1100" height="619" alt="Queen room — desk, door and curtain" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="2" data-cap="Queen room — curtain and hanger rail" aria-label="Open photo 3 of 12: Queen room — curtain and hanger rail">
+              <img src="photos/daeheung/03.jpg" width="1100" height="619" alt="Queen room — curtain and hanger rail" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="3" data-cap="Entrance, hallway and round table" aria-label="Open photo 4 of 12: Entrance, hallway and round table">
+              <img src="photos/daeheung/04.jpg" width="1100" height="619" alt="Entrance, hallway and round table" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="4" data-cap="Hallway looking to the kitchen" aria-label="Open photo 5 of 12: Hallway looking to the kitchen">
+              <img src="photos/daeheung/05.jpg" width="1100" height="619" alt="Hallway looking to the kitchen" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="5" data-cap="Kitchen — sink, gas hob, fridge, rice cooker, coffee machine, microwave" aria-label="Open photo 6 of 12: Kitchen — sink, gas hob, fridge, rice cooker, coffee machine, microwave">
+              <img src="photos/daeheung/06.jpg" width="1100" height="619" alt="Kitchen — sink, gas hob, fridge, rice cooker, coffee machine, microwave" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="6" data-cap="Small room — wood desk, mirror, lamp and bed" aria-label="Open photo 7 of 12: Small room — wood desk, mirror, lamp and bed">
+              <img src="photos/daeheung/07.jpg" width="1100" height="619" alt="Small room — wood desk, mirror, lamp and bed" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="7" data-cap="Small room — wood hanger rail, desk and curtain" aria-label="Open photo 8 of 12: Small room — wood hanger rail, desk and curtain">
+              <img src="photos/daeheung/08.jpg" width="1100" height="619" alt="Small room — wood hanger rail, desk and curtain" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="8" data-cap="Small room — bed and air conditioner" aria-label="Open photo 9 of 12: Small room — bed and air conditioner">
+              <img src="photos/daeheung/09.jpg" width="1100" height="619" alt="Small room — bed and air conditioner" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="9" data-cap="Small room — bed, wood hanger rail and air purifier" aria-label="Open photo 10 of 12: Small room — bed, wood hanger rail and air purifier">
+              <img src="photos/daeheung/10.jpg" width="1100" height="619" alt="Small room — bed, wood hanger rail and air purifier" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="10" data-cap="Bathroom — basin, toilet and shower curtain" aria-label="Open photo 11 of 12: Bathroom — basin, toilet and shower curtain">
+              <img src="photos/daeheung/11.jpg" width="1100" height="619" alt="Bathroom — basin, toilet and shower curtain" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="shot" data-i="11" data-cap="Bathroom — washing machine, towels, shampoo and hairdryer" aria-label="Open photo 12 of 12: Bathroom — washing machine, towels, shampoo and hairdryer">
+              <img src="photos/daeheung/12.jpg" width="1100" height="619" alt="Bathroom — washing machine, towels, shampoo and hairdryer" loading="lazy" decoding="async">
+            </button>
+          </div>
+          <div class="album-foot">
+            <button type="button" class="arrow" data-prev aria-label="Previous photo">&#8592;</button>
+            <p class="album-cap" data-caption>Queen room — bed, hanger rail, desk, mirror</p>
+            <button type="button" class="arrow" data-next aria-label="Next photo">&#8594;</button>
+          </div>
+          <div class="album-track" aria-hidden="true"><i data-progress style="width:8.33%"></i></div>
+        </section>
+
+        <header class="p-head">
+          <p class="eyebrow">02 — Daeheung-dong</p>
+          <h2>A little home<br>in Daeheung</h2>
+          <p class="ko">대흥의 작은 집 · 38 Gosan 16-gil</p>
+          <p class="lede">A ground-floor home of your own on a quiet lane between two universities. No stairs, no elevator, no neighbour sharing your walls — and the airport bus stopping at Ewha station, seven minutes on foot.</p>
+        </header>
+
+      <div class="p-body">
+
+        <ul class="figures fig-plan">
+          <li><b>2</b><span>bedrooms each</span></li>
+          <li><b>2</b><span>base guests, more on request</span></li>
+          <li><b>₩1.7m</b><span>per 30 nights, from</span></li>
+        </ul>
+
+        <figure class="plan">
+          <svg class="dp" viewBox="0 0 280 190" role="img" aria-label="Floor plan of the Daeheung home on the ground floor: the entrance on the right opens into a living-hall corridor that runs to the kitchen at the far end, the kitchen carrying on into the left corner, with the bathroom on the left of that corridor; the two bedrooms at the top are divided by a curtain, bedroom 1 (queen) on the right and bedroom 2 (super single) on the left">
+            <!-- floors -->
+            <rect class="fl2" x="14" y="20" width="124" height="76"/>
+            <rect class="fl1" x="138" y="20" width="128" height="76"/>
+            <rect class="fl1" x="14" y="96" width="78" height="72"/>
+            <rect class="fl4" x="92" y="132" width="104" height="36"/>
+            <rect class="fl3" x="92" y="96" width="174" height="36"/>
+            <rect class="fl3" x="196" y="132" width="70" height="36"/>
+            <!-- outer walls -->
+            <line class="wall" x1="14" y1="20" x2="266" y2="20"/>
+            <line class="wall" x1="14" y1="168" x2="266" y2="168"/>
+            <line class="wall" x1="14" y1="20" x2="14" y2="168"/>
+            <line class="wall" x1="266" y1="20" x2="266" y2="100"/>
+            <line class="wall" x1="266" y1="130" x2="266" y2="168"/>
+            <!-- the two bedrooms, divided by a curtain, a door each onto the hall -->
+            <line class="curtain" x1="138" y1="20" x2="138" y2="96"/>
+            <line class="wall" x1="14" y1="96" x2="96" y2="96"/>
+            <line class="wall" x1="116" y1="96" x2="190" y2="96"/>
+            <line class="wall" x1="210" y1="96" x2="266" y2="96"/>
+            <!-- kitchen open at the end of the corridor, carrying on into the left corner -->
+            <line class="wall" x1="92" y1="132" x2="92" y2="168"/>
+            <!-- bathroom on the left-hand side of the corridor -->
+            <line class="wall" x1="92" y1="132" x2="138" y2="132"/>
+            <line class="wall" x1="162" y1="132" x2="196" y2="132"/>
+            <line class="wall" x1="196" y1="132" x2="196" y2="168"/>
+            <!-- windows -->
+            <line class="win" x1="40" y1="20" x2="92" y2="20"/>
+            <line class="win" x1="180" y1="20" x2="236" y2="20"/>
+            <line class="win" x1="56" y1="168" x2="88" y2="168"/>
+            <!-- doors -->
+            <line class="door" x1="116" y1="96" x2="116" y2="80"/>
+            <line class="door" x1="190" y1="96" x2="190" y2="80"/>
+            <line class="door" x1="138" y1="132" x2="138" y2="148"/>
+            <line class="door" x1="266" y1="100" x2="246" y2="100"/>
+            <!-- rooms -->
+            <text x="70" y="50" text-anchor="middle">Bedroom 2</text>
+            <text class="sub" x="70" y="60" text-anchor="middle">Super single</text>
+            <text x="202" y="50" text-anchor="middle">Bedroom 1</text>
+            <text class="sub" x="202" y="60" text-anchor="middle">Queen</text>
+            <text class="sub" x="144" y="92" text-anchor="start">curtain</text>
+            <text x="46" y="128" text-anchor="middle">Kitchen</text>
+            <text x="144" y="152" text-anchor="middle">Bathroom</text>
+            <text x="170" y="116" text-anchor="middle">Living / Hall</text>
+            <text class="sub" x="258" y="116" text-anchor="end">Entrance</text>
+            <text class="dim" x="262" y="14" text-anchor="end">1F</text>
+          </svg>
+          <figcaption>From the front door a living-hall corridor runs straight on to the kitchen at the far end, which carries on into the left corner; the bathroom is on the left of that corridor. The two bedrooms are divided by a curtain, not by a wall.</figcaption>
+        </figure>
+
+        <section class="block">
+          <div class="sec-h"><span>What you get</span></div>
+          <ul class="hl">
+            <li><b>Your own front door, on the ground floor</b><span>No stairs, no elevator and no shared hallway. It is a whole ground-floor house — nobody living next door to you through the wall.</span></li>
+            <li><b>Hotel-style bedding</b><span>Both beds are made up with hotel-style bedding, and each bed comes with four pillows — eight in total.</span></li>
+            <li><b>Ondol heating for a Seoul winter</b><span>Korean underfloor heating, an electric blanket on each bed, and an English guide for the boiler, the door lock and recycling.</span></li>
+            <li><b>Close to campus and to work</b><span>Ewha, Sogang, Sinchon, Hongdae and Gongdeok are a stop or two away. A desk in each room, a kitchen bar table, and the home's own Wi-Fi.</span></li>
+            <li><b>Stocked, so you can just arrive</b><span>Hotel-style bedding, towels, shampoo and body wash, toilet paper, laundry and dish soap, cookware and dishes are all here. Bring a suitcase and your toothbrush, not a starter kit.</span></li>
+            <li><b>The airport bus, without a transfer</b><span>Limousine 6002 runs from Incheon Airport to Ewha station, then seven or eight minutes on foot — about 74 minutes door to door.</span></li>
+          </ul>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>Getting here</span></div>
+          <ul class="walks">
+            <li><span class="to">Ewha Womans Univ. Station · Line 2</span><span class="dots"></span><span class="min">7–8 min walk</span></li>
+            <li><span class="to">Daeheung Station · Line 6</span><span class="dots"></span><span class="min">8–9 min walk</span></li>
+            <li><span class="to">Sinchon · Hongdae · Gongdeok</span><span class="dots"></span><span class="min">1–2 stops</span></li>
+            <li><span class="to">Nearest bus stop</span><span class="dots"></span><span class="min">2 min walk</span></li>
+            <li><span class="to">Incheon Airport · bus 6002 direct to Ewha station</span><span class="dots"></span><span class="min">~74 min</span></li>
+          </ul>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>Long stays · free nights</span></div>
+          <ul class="tiers">
+            <li><span class="n">60 nights or more</span><span class="dots"></span><span class="g">2 nights free</span></li>
+            <li><span class="n">90 nights or more</span><span class="dots"></span><span class="g">4 nights free</span></li>
+            <li><span class="n">120 nights or more</span><span class="dots"></span><span class="g">6 nights free</span></li>
+            <li><span class="n">180 nights or more</span><span class="dots"></span><span class="g">8 nights free</span></li>
+            <li><span class="n">365 nights or more</span><span class="dots"></span><span class="g">10 nights free</span></li>
+          </ul>
+          <p class="tier-note">Free nights are taken off the rent — book 90 nights, pay for 86.</p>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>The house in numbers</span></div>
+          <dl class="facts">
+            <div><dt>Area</dt><dd>21 m²</dd></div>
+            <div><dt>Bedrooms</dt><dd>2, divided by a curtain</dd></div>
+            <div><dt>Beds</dt><dd>1 queen + 1 super single</dd></div>
+            <div><dt>Beds made up</dt><dd>Hotel-style, 4 pillows each</dd></div>
+            <div><dt>Bathroom</dt><dd>1, private</dd></div>
+            <div><dt>Guests</dt><dd>Base 2 · extra on inquiry</dd></div>
+            <div><dt>Level</dt><dd>Ground floor, no stairs</dd></div>
+            <div><dt>Elevator</dt><dd>None</dd></div>
+            <div><dt>Parking</dt><dd>None — no car space</dd></div>
+            <div><dt>Check-in / out</dt><dd>16:00 / 11:00</dd></div>
+            <div><dt>Entry</dt><dd>Self check-in, digital lock</dd></div>
+            <div><dt>Minimum stay</dt><dd>30 nights</dd></div>
+          </dl>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>In the home</span></div>
+          <div class="amens">
+            <div>
+              <h4>Included</h4>
+              <ul class="yes">
+                <li>Wi-Fi</li>
+                <li>Ondol heating and hot water</li>
+                <li>Electric blanket on each bed</li>
+                <li>Hotel-style bedding, 4 pillows per bed</li>
+                <li>Towels</li>
+                <li>Shampoo, treatment (conditioner) and body wash</li>
+                <li>Air conditioner</li>
+                <li>Desk and chair in each room</li>
+                <li>Kitchen bar table, dining table</li>
+                <li>Fridge, gas hob, microwave, rice cooker, coffee maker</li>
+                <li>Cookware, dishes, kettle</li>
+                <li>Washing machine and drying rack</li>
+                <li>Air purifier, dehumidifier, vacuum</li>
+                <li>Hairdryer, wardrobe, hangers</li>
+                <li>Toilet paper, soap, detergent</li>
+                <li>Digital door lock, exterior CCTV, fire extinguisher</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Not included</h4>
+              <ul class="no">
+                <li>TV</li>
+                <li>Clothes dryer</li>
+                <li>Toothpaste, toothbrush and personal hygiene items</li>
+                <li>Bathtub</li>
+                <li>Parking</li>
+                <li>Cleaning during your stay</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>Prohibited · house rules</span></div>
+          <ul class="bans">
+            <li><span class="bx" aria-hidden="true">✕</span><span><b>No pets</b>No pets of any kind — bedding and ondol floors are kept pet-free for the next guest.</span></li>
+            <li><span class="bx" aria-hidden="true">✕</span><span><b>No smoking indoors</b>Not in the rooms, the bathroom or the stairwell down to the door.</span></li>
+            <li><span class="bx" aria-hidden="true">✕</span><span><b>No parties</b>A quiet neighbour lives upstairs — a noise complaint can end your stay.</span></li>
+            <li><span class="bx" aria-hidden="true">✕</span><span><b>No outside visitors</b>Only the guests named on the booking stay overnight.</span></li>
+          </ul>
+          <p class="tier-note">All four sit in the one-page lease you sign before moving in.</p>
+        </section>
+
+        <section class="block">
+          <div class="sec-h"><span>Good to know</span></div>
+          <ul class="notes">
+            <li>The two rooms are separated by a curtain, not by walls and doors. You get two beds and two desks, not two closed rooms.</li>
+            <li>There is no parking on the property. The lane is narrow, and the station is a seven-minute walk.</li>
+            <li>Towels, bedding, shampoo, treatment and body wash are here. Bring your own toothbrush and toothpaste.</li>
+            <li>Check-in from 16:00, check-out by 11:00. Self check-in with a digital door lock; the code and the English guide arrive before you land.</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="rate" data-rate="daeheung" aria-label="Rate calculator for the Daeheung home">
+        <div class="rate-head">
+          <p class="eyebrow">Direct booking</p>
+          <h3>Your monthly rate</h3>
+          <div class="stamp" aria-hidden="true"><b>0%</b><span>platform fee</span></div>
+        </div>
+
+        <div class="lead-price">
+          <p class="now"><b>₩1,700,000</b><span>/ 30 nights</span></p>
+          <p class="was">Regular <s>₩2,200,000</s></p>
+          <span class="badge-special">Grand opening · ₩500,000 off</span>
+        </div>
+
+        <div class="cal" data-cal>
+          <div class="cal-head">
+            <button type="button" class="cal-nav" data-cal-prev aria-label="Previous month">&#8249;</button>
+            <p class="cal-title" data-cal-title>January 2027</p>
+            <button type="button" class="cal-nav" data-cal-next aria-label="Next month">&#8250;</button>
+          </div>
+          <div class="cal-dow" aria-hidden="true">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+          </div>
+          <div class="cal-grid" data-cal-grid role="group" aria-label="Days of the month"></div>
+          <p class="cal-note" data-cal-note aria-live="polite"></p>
+          <ul class="cal-key">
+            <li><i class="k-booked" aria-hidden="true"></i>Booked</li>
+            <li><i class="k-avail" aria-hidden="true"></i>Available</li>
+            <li><i class="k-sel" aria-hidden="true"></i>Selected</li>
+          </ul>
+        </div>
+
+        <p class="dates-cap">Or type exact dates</p>
+        <div class="dates">
+          <label><span>Check-in</span><input type="date" data-in aria-label="Check-in date"></label>
+          <label><span>Check-out</span><input type="date" data-out aria-label="Check-out date"></label>
+        </div>
+
+        <div class="quick">
+          <p class="cap">Or pick a length</p>
+          <div class="chips" data-chips>
+            <button type="button" data-nights="30" aria-pressed="false">30n</button>
+            <button type="button" data-nights="60" aria-pressed="false">60n</button>
+            <button type="button" data-nights="90" aria-pressed="false">90n</button>
+            <button type="button" data-nights="120" aria-pressed="false">120n</button>
+            <button type="button" data-nights="180" aria-pressed="false">180n</button>
+            <button type="button" data-nights="365" aria-pressed="false">365n</button>
+          </div>
+        </div>
+
+        <p class="warn" data-warn hidden></p>
+
+        <div class="rows">
+          <div class="row"><span class="k" data-k-rent>Rent</span><span class="v" data-v-rent>—</span></div>
+          <div class="row"><span class="k" data-k-maint>Maintenance</span><span class="v" data-v-maint>—</span></div>
+          <div class="row"><span class="k">Cleaning · one-time</span><span class="v" data-v-clean>—</span></div>
+          <div class="row disc" data-row-disc hidden><span class="k" data-k-disc>Long stay</span><span class="v" data-v-disc>—</span></div>
+          <div class="row note" data-row-next hidden><span class="k" data-k-next></span><span class="v"></span></div>
+        </div>
+
+        <div class="total">
+          <span class="lbl">Total</span>
+          <b data-v-total>—</b>
+        </div>
+        <div class="perm"><span>Works out to</span><span class="v" data-v-per30>—</span></div>
+
+        <div class="dep">
+          <div class="top"><span>Deposit</span><b data-v-dep>₩1,000,000</b></div>
+          <p>Refundable, and not part of the total above. Paid when you book, or as set out in the lease, and returned after you move out.</p>
+        </div>
+
+        <p class="saving" data-v-saving></p>
+
+        <p class="fine"><b>Utilities included.</b> Electricity, water, gas and high-speed Wi-Fi are covered by the maintenance fee. Cleaning is charged once per stay.</p>
+        <a class="go" href="#booking">Request these dates</a>
+      </aside>
+    </article>
+  </main>
+
+  <!-- ================= BOTH HOMES AT A GLANCE ================= -->
+  <section class="glance">
+    <p class="eyebrow">Both homes</p>
+    <p class="lede">One home in Mangwon, five minutes from the Han river and Mangnidan-gil; one in Daeheung, a quiet lane between Ewha, Sogang and Sinchon. Both are fully furnished two-bedroom homes with a kitchen of their own and Korean ondol heating — rented straight from the host, with no platform commission and a small English lease you can actually read.</p>
+  </section>
+
+  <!-- ================= BOOKING ================= -->
+  <section class="booking" id="booking">
+    <div class="booking-grid">
+      <div>
+        <p class="eyebrow">Booking</p>
+        <h2>Three steps,<br>no platform in between.</h2>
+        <p class="lede" style="color:var(--ink2);margin-top:16px;max-width:46ch;font-size:15.5px">You pay the host directly. That takes the platform commission out of the price, and it keeps the two of us talking in one thread from the first question to the day you leave.</p>
+
+        <ol class="steps">
+          <li><span class="n">01</span><span><b>Send this request</b><span>You will get a reply within a day with availability, the final quote and the lease.</span></span></li>
+          <li><span class="n">02</span><span><b>Sign a one-page English lease</b><span>Dates, rent, deposit, maintenance, house rules — the same numbers you see here, nothing buried.</span></span></li>
+          <li><span class="n">03</span><span><b>Pay the deposit to hold the dates</b><span>Then the rent on the day you move in — monthly instalments are fine for long stays.</span></span></li>
+        </ol>
+
+        <div class="pay-title">
+          <div class="sec-h"><span>How you would pay</span></div>
+          <div class="pays" role="radiogroup" aria-label="Payment method">
+            <button type="button" class="pay" role="radio" aria-checked="false" data-pay="paypal">
+              <span class="dot" aria-hidden="true"></span>
+              <span>
+                <span class="nm">PayPal</span>
+                <span class="tag">International cards and PayPal balance — the usual choice for guests outside Korea.</span>
+                <span class="fee">Approx. 7.5% PayPal &amp; currency conversion fee may apply, on top of the amount you send.</span>
+                <span class="detail">Payment link: <span class="nowrap">paypal.me/travelerMJ</span><span class="detail-note">Picking PayPal here opens the tappable link just below.</span></span>
+              </span>
+            </button>
+            <button type="button" class="pay" role="radio" aria-checked="false" data-pay="wise">
+              <span class="dot" aria-hidden="true"></span>
+              <span>
+                <span class="nm">Wise</span>
+                <span class="tag">Low-fee international transfer, if you would rather send from your own bank.</span>
+                <span class="detail"><span class="dline"><span class="dk">Bank</span><span>KEB Hana Bank (하나은행)</span></span><span class="dline"><span class="dk">Account</span><span class="nowrap">125-910341-04907</span></span><span class="dline"><span class="dk">Holder</span><span>JO MIN JI</span></span><span class="dline"><span class="dk">SWIFT</span><span>KOEXKRSE</span></span><span class="detail-note">These details are confirmed again on the final invoice and lease once your booking is confirmed, before you send anything.</span></span>
+              </span>
+            </button>
+            <button type="button" class="pay" role="radio" aria-checked="false" data-pay="kbank">
+              <span class="dot" aria-hidden="true"></span>
+              <span>
+                <span class="nm">Korean bank transfer</span>
+                <span class="tag">For guests who already have a Korean bank account.</span>
+                <span class="detail">KEB Hana Bank (하나은행) · <span class="nowrap">125-910341-04907</span> · <span class="nowrap">JO MIN JI (조민지)</span></span>
+              </span>
+            </button>
+          </div>
+          <p class="paylink" data-paylink hidden>PayPal payment link: <a href="https://paypal.me/travelerMJ" target="_blank" rel="noopener">paypal.me/travelerMJ</a><span class="note">Open it once your dates are confirmed and the one-page lease is signed — the deposit and rent go through it, never before.</span><span class="note">Approx. 7.5% PayPal &amp; currency conversion fee may apply, on top of the amount you send.</span></p>
+        </div>
+      </div>
+
+      <div class="formcard">
+        <form id="bookForm" novalidate>
+          <div class="stayline">
+            <p class="h" data-sum-home>A little home in Mangwon</p>
+            <p class="d" data-sum-dates>2 Jan 2027 → 1 Feb 2027 · 30 nights</p>
+            <p class="t">Quoted total <b data-sum-total>₩1,900,000</b> · <a href="#p-mangwon" data-sum-link style="color:var(--clay)">change dates</a></p>
+            <p class="dep-note" data-sum-dep>Plus a refundable deposit of ₩1,000,000, separate from the total.</p>
+            <p class="err" data-date-err></p>
+          </div>
+
+          <h3 style="font-family:Hahmlet,Georgia,serif;font-size:22px;line-height:1.25;letter-spacing:-.01em;margin-bottom:2px">Send a booking request</h3>
+          <p class="formnote" style="margin-bottom:6px">Nothing is charged here. This builds a summary you send to the host.</p>
+
+          <p class="notice" id="formNotice" hidden></p>
+
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input type="text" id="f-name" name="name" autocomplete="name" placeholder="Jane Doe">
+            <span class="err"></span>
+          </div>
+
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input type="email" id="f-email" name="email" autocomplete="email" inputmode="email" placeholder="jane@example.com">
+            <span class="err"></span>
+          </div>
+
+          <div class="field">
+            <label for="f-contact">WhatsApp or KakaoTalk <span style="text-transform:none;letter-spacing:0;color:var(--ink3)">(optional)</span></label>
+            <input type="text" id="f-contact" name="contact" placeholder="+82 10 0000 0000">
+            <span class="err"></span>
+          </div>
+
+          <div class="two">
+            <div class="field">
+              <label for="f-guests">Guests</label>
+              <select id="f-guests" name="guests">
+                <option value="1 guest">1 guest</option>
+                <option value="2 guests (base)" selected>2 guests (base)</option>
+                <option value="3+ guests (upon inquiry)">3+ guests (upon inquiry)</option>
+              </select>
+              <span class="err"></span>
+            </div>
+            <div class="field">
+              <label for="f-purpose">Why you are in Seoul</label>
+              <select id="f-purpose" name="purpose">
+                <option value="Month-long stay">Month-long stay</option>
+                <option value="Workation / remote work">Workation / remote work</option>
+                <option value="Language course or exchange">Language course or exchange</option>
+                <option value="Internship or study">Internship or study</option>
+                <option value="Business trip">Business trip</option>
+                <option value="Travel">Travel</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="err"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-note">Anything the host should know <span style="text-transform:none;letter-spacing:0;color:var(--ink3)">(optional)</span></label>
+            <textarea id="f-note" name="note" placeholder="Arrival time, flight number, questions about the bathroom ceiling..."></textarea>
+            <span class="err"></span>
+          </div>
+
+          <label class="check" id="wrap-pet">
+            <input type="checkbox" id="f-pet">
+            <span>I am not bringing a pet, and I have read that pets are not allowed.</span>
+          </label>
+
+          <label class="check" id="wrap-rules">
+            <input type="checkbox" id="f-rules">
+            <span>I have read the house rules: no pets, no smoking indoors, no parties, no outside visitors — and quiet hours in a residential street.</span>
+          </label>
+
+          <button type="submit" class="submit">Review my request</button>
+          <p class="formnote">Payment method: <b data-sum-pay style="color:var(--ink2)">not chosen yet</b> — pick PayPal, Wise or a bank transfer above.</p>
+        </form>
+
+        <div class="success" id="success" hidden>
+          <h3>Your request is ready</h3>
+          <p>Nothing has been sent yet. Copy the summary below and send it to the host — KakaoTalk <b>Traveler_MJ</b> or WhatsApp <b>TravelerMJ</b>. You will hear back within a day with availability and the lease.</p>
+          <div class="receipt" id="receipt"></div>
+          <div class="success-actions">
+            <button type="button" class="btn" id="copyBtn">Copy booking request</button>
+            <button type="button" class="btn ghost" id="editBtn">Edit details</button>
+          </div>
+          <p class="copied" id="copiedMsg">Press and hold the summary to copy it if the button does nothing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="mark">A little home</div>
+    <p>Two homes in Mapo-gu, Seoul — Mangwon and Daeheung — booked directly with the host, without a platform in between.</p>
+    <p class="contact">Talk to the host · KakaoTalk <b>Traveler_MJ</b> · WhatsApp <b>TravelerMJ</b></p>
+    <p class="legal">Rates in Korean won. Payments go directly to the host — the bank details and the PayPal link (paypal.me/travelerMJ) are repeated on the final invoice and the lease, and nothing is sent before you have both and have signed.</p>
+  </footer>
+
+  <div class="lb" data-lb role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <div class="lb-bar">
+    <span class="lb-count" data-lb-count>1 / 15</span>
+    <button type="button" class="lb-close" data-lb-close aria-label="Close photo viewer">&#10005;</button>
+  </div>
+  <div class="lb-stage">
+    <button type="button" class="lb-nav prev" data-lb-prev aria-label="Previous photo">&#8592;</button>
+    <img data-lb-img src="" alt="">
+    <button type="button" class="lb-nav next" data-lb-next aria-label="Next photo">&#8594;</button>
+  </div>
+  <p class="lb-cap" data-lb-cap></p>
+</div>
+
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var CONFIG = {
+    minNights: 30,
+    platformFeePct: 10,
+    homes: {
+      mangwon: {
+        name: 'A little home in Mangwon',
+        availableFrom: '2027-01-02',
+        rent30: 1600000,
+        list30: 1900000,
+        maint30: 200000,
+        cleaning: 100000,
+        deposit: 1000000,
+        bonusKind: 'nights',
+        bonusTiers: [ { n: 365, free: 10 }, { n: 180, free: 8 }, { n: 120, free: 6 }, { n: 90, free: 4 }, { n: 60, free: 2 } ]
+      },
+      daeheung: {
+        name: 'A little home in Daeheung',
+        availableFrom: '2027-01-11',
+        rent30: 1700000,
+        list30: 2200000,
+        maint30: 200000,
+        cleaning: 100000,
+        deposit: 1000000,
+        bonusKind: 'nights',
+        bonusTiers: [ { n: 365, free: 10 }, { n: 180, free: 8 }, { n: 120, free: 6 }, { n: 90, free: 4 }, { n: 60, free: 2 } ]
+      }
+    }
+  };
+
+  var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var state = { home: 'mangwon', payment: null };
+
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+  function won(n) {
+    var s = String(Math.abs(Math.round(n)));
+    s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (n < 0 ? '\u2212\u20A9' : '\u20A9') + s;
+  }
+
+  function parseISO(s) {
+    if (!s) return null;
+    var p = s.split('-');
+    if (p.length !== 3) return null;
+    var d = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+    return isNaN(d.getTime()) ? null : d;
+  }
+
+  function iso(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function addDays(d, n) { var x = new Date(d.getTime()); x.setDate(x.getDate() + n); return x; }
+  function nightsBetween(a, b) { return Math.round((b.getTime() - a.getTime()) / 86400000); }
+  function fmtDate(d) { return d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear(); }
+
+  function roundT(v) { return Math.round(v / 10000) * 10000; }
+
+  function bonusTier(h, nights) {
+    for (var i = 0; i < h.bonusTiers.length; i++) {
+      if (nights >= h.bonusTiers[i].n) return h.bonusTiers[i];
+    }
+    return null;
+  }
+
+  function nextTier(h, nights) {
+    for (var i = h.bonusTiers.length - 1; i >= 0; i--) {
+      if (nights < h.bonusTiers[i].n) return h.bonusTiers[i];
+    }
+    return null;
+  }
+
+  function bonusLabel(h, tier) {
+    if (!tier) return '';
+    return h.bonusKind === 'nights'
+      ? tier.free + (tier.free === 1 ? ' night free' : ' nights free')
+      : tier.p + '% off rent';
+  }
+
+  function quote(key, nights) {
+    var h = CONFIG.homes[key];
+    var n = Math.max(0, nights || 0);
+    var empty = { nights: 0, rent: 0, maint: 0, credit: 0, free: 0, pct: 0, cleaning: 0, total: 0, per30: 0, platform: 0, deposit: h.deposit };
+    if (n <= 0) return empty;
+
+    var rentFull = roundT(h.rent30 * n / 30);
+    var maint = roundT(h.maint30 * n / 30);
+    var tier = bonusTier(h, n);
+    var free = 0;
+    var pct = 0;
+    var rent = rentFull;
+
+    if (tier) {
+      if (h.bonusKind === 'nights') {
+        free = tier.free;
+        var billed = Math.max(0, n - free);
+        rent = roundT(h.rent30 * billed / 30);
+      } else {
+        pct = tier.p;
+        rent = roundT(rentFull * (100 - pct) / 100);
+      }
+    }
+
+    var credit = rentFull - rent;
+    var total = rent + maint + h.cleaning;
+    var per30 = n > 0 ? roundT(total / (n / 30)) : 0;
+    var platform = roundT(total * CONFIG.platformFeePct / 100);
+
+    return { nights: n, rent: rentFull, maint: maint, credit: credit, free: free, pct: pct,
+             cleaning: h.cleaning, total: total, per30: per30, platform: platform, deposit: h.deposit };
+  }
+
+  var panels = {
+    mangwon: document.getElementById('p-mangwon'),
+    daeheung: document.getElementById('p-daeheung')
+  };
+
+  function q(root, sel) { return root.querySelector(sel); }
+
+  function setText(root, sel, text) {
+    var el = q(root, sel);
+    if (el) el.textContent = text;
+  }
+
+  /* ---------- availability calendar ---------- */
+  var FULL_MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var CAL = {
+    min: { y: 2026, m: 11 },
+    max: { y: 2027, m: 11 },
+    view: { mangwon: { y: 2027, m: 0 }, daeheung: { y: 2027, m: 0 } },
+    pick: { mangwon: null, daeheung: null },
+    hint: { mangwon: '', daeheung: '' }
+  };
+
+  function monthNum(v) { return v.y * 12 + v.m; }
+
+  function setCalMonth(key, d) {
+    var n = d.getFullYear() * 12 + d.getMonth();
+    if (n < monthNum(CAL.min)) CAL.view[key] = { y: CAL.min.y, m: CAL.min.m };
+    else if (n > monthNum(CAL.max)) CAL.view[key] = { y: CAL.max.y, m: CAL.max.m };
+    else CAL.view[key] = { y: d.getFullYear(), m: d.getMonth() };
+  }
+
+  function renderCal(key) {
+    var p = panels[key];
+    var root = q(p, '[data-cal]');
+    if (!root) return;
+
+    var h = CONFIG.homes[key];
+    var v = CAL.view[key];
+    var c = card(key);
+
+    setText(root, '[data-cal-title]', FULL_MONTHS[v.m] + ' ' + v.y);
+    q(root, '[data-cal-prev]').disabled = monthNum(v) <= monthNum(CAL.min);
+    q(root, '[data-cal-next]').disabled = monthNum(v) >= monthNum(CAL.max);
+
+    var startDow = new Date(v.y, v.m, 1).getDay();
+    var daysIn = new Date(v.y, v.m + 1, 0).getDate();
+    var inIso = c.a ? iso(c.a) : '';
+    var outIso = c.b ? iso(c.b) : '';
+    var lastNight = (c.a && c.b && nightsBetween(c.a, c.b) > 0) ? iso(addDays(c.b, -1)) : '';
+    var html = '';
+
+    for (var b = 0; b < startDow; b++) {
+      html += '<span class="cal-day is-void" aria-hidden="true"></span>';
+    }
+
+    for (var d = 1; d <= daysIn; d++) {
+      var dt = new Date(v.y, v.m, d);
+      var s = iso(dt);
+      var booked = s < h.availableFrom;
+      var cls = 'cal-day';
+      var label = d + ' ' + MONTHS[v.m] + ' ' + v.y;
+      if (booked) {
+        cls += ' is-booked';
+        label += ', already booked';
+      } else {
+        if (inIso && s >= inIso && outIso && s < outIso) cls += ' is-sel';
+        if (s === inIso) cls += ' is-start';
+        if (s === lastNight) cls += ' is-end';
+      }
+      html += '<button type="button" class="' + cls + '" data-cal-day="' + s + '"' +
+              (booked ? ' aria-disabled="true"' : '') + ' aria-label="' + label + '">' +
+              '<span class="dn">' + d + '</span></button>';
+    }
+
+    var tail = (7 - (startDow + daysIn) % 7) % 7;
+    for (var t = 0; t < tail; t++) {
+      html += '<span class="cal-day is-void" aria-hidden="true"></span>';
+    }
+
+    q(root, '[data-cal-grid]').innerHTML = html;
+
+    var msg;
+    if (CAL.pick[key]) {
+      msg = 'Check-in ' + fmtDate(parseISO(CAL.pick[key])) + ' \u2014 now tap your check-out date.';
+    } else if (CAL.hint[key]) {
+      msg = CAL.hint[key];
+    } else if (c.a && c.b && c.nights > 0) {
+      msg = fmtDate(c.a) + ' \u2192 ' + fmtDate(c.b) + ' \u00b7 ' + c.nights + (c.nights === 1 ? ' night' : ' nights');
+      if (c.nights < CONFIG.minNights) msg += ' \u00b7 under the ' + CONFIG.minNights + '-night minimum';
+    } else {
+      msg = 'Pick your check-in date on the calendar.';
+    }
+    q(root, '[data-cal-note]').textContent = msg;
+  }
+
+  function card(key) {
+    var p = panels[key];
+    var inEl = q(p, '[data-in]');
+    var outEl = q(p, '[data-out]');
+    var a = parseISO(inEl.value);
+    var b = parseISO(outEl.value);
+    return { panel: p, inEl: inEl, outEl: outEl, a: a, b: b, nights: (a && b) ? nightsBetween(a, b) : 0 };
+  }
+
+  function renderCard(key) {
+    var h = CONFIG.homes[key];
+    var c = card(key);
+    var p = c.panel;
+    var avail = parseISO(h.availableFrom);
+    var messages = [];
+
+    if (!c.a) {
+      messages.push('Pick a check-in date to see the price.');
+    } else if (c.a.getTime() < avail.getTime()) {
+      messages.push('This home is free from ' + fmtDate(avail) + '.');
+    }
+    if (c.a && c.b && c.nights <= 0) {
+      messages.push('Check-out has to come after check-in.');
+    } else if (c.a && c.b && c.nights < CONFIG.minNights) {
+      messages.push('The minimum stay is ' + CONFIG.minNights + ' nights.');
+    }
+
+    var warnEl = q(p, '[data-warn]');
+    if (messages.length) {
+      warnEl.textContent = messages.join(' ');
+      warnEl.hidden = false;
+    } else {
+      warnEl.hidden = true;
+      warnEl.textContent = '';
+    }
+
+    var qt = quote(key, c.nights);
+    var empty = qt.nights <= 0;
+    var suffix = qt.nights === 1 ? ' night' : ' nights';
+
+    setText(p, '[data-k-rent]', empty ? 'Rent' : 'Rent · ' + qt.nights + suffix);
+    setText(p, '[data-v-rent]', empty ? '—' : won(qt.rent));
+    setText(p, '[data-k-maint]', empty ? 'Maintenance' : 'Maintenance · ' + qt.nights + suffix);
+    setText(p, '[data-v-maint]', empty ? '—' : won(qt.maint));
+    setText(p, '[data-v-clean]', empty ? '—' : won(qt.cleaning));
+    setText(p, '[data-v-total]', empty ? '—' : won(qt.total));
+    setText(p, '[data-v-per30]', empty ? '—' : won(qt.per30) + ' / 30 nights');
+    setText(p, '[data-v-dep]', won(qt.deposit));
+    setText(p, '[data-v-saving]', qt.platform > 0
+      ? 'About ' + won(qt.platform) + ' less than the same stay booked through a platform (est. 10% commission).'
+      : '');
+
+    var discRow = q(p, '[data-row-disc]');
+    var nextRow = q(p, '[data-row-next]');
+    if (qt.credit > 0) {
+      discRow.hidden = false;
+      setText(p, '[data-k-disc]', h.bonusKind === 'nights'
+        ? 'Long stay · ' + qt.free + ' nights free'
+        : 'Long stay · ' + qt.pct + '% off rent');
+      setText(p, '[data-v-disc]', won(-qt.credit));
+      nextRow.hidden = true;
+    } else {
+      discRow.hidden = true;
+      var nd = nextTier(h, qt.nights);
+      if (nd && qt.nights > 0) {
+        nextRow.hidden = false;
+        setText(p, '[data-k-next]', nd.n + ' nights or more: ' + bonusLabel(h, nd));
+      } else {
+        nextRow.hidden = true;
+      }
+    }
+
+    var chips = p.querySelectorAll('[data-chips] button');
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].setAttribute('aria-pressed', Number(chips[i].getAttribute('data-nights')) === qt.nights ? 'true' : 'false');
+    }
+
+    renderCal(key);
+    updateSummary();
+  }
+
+  function activeQuote() {
+    var c = card(state.home);
+    return { card: c, quote: quote(state.home, c.nights) };
+  }
+
+  function updateSummary() {
+    var a = activeQuote();
+    var h = CONFIG.homes[state.home];
+    setText(document, '[data-sum-home]', h.name);
+    var datesEl = q(document, '[data-sum-dates]');
+    if (a.card.a && a.card.b && a.card.nights > 0) {
+      datesEl.textContent = fmtDate(a.card.a) + ' \u2192 ' + fmtDate(a.card.b) + ' · ' + a.card.nights + ' nights';
+    } else {
+      datesEl.textContent = 'Choose dates in the rate card';
+    }
+    setText(document, '[data-sum-total]', a.quote.nights > 0 ? won(a.quote.total) : '—');
+    setText(document, '[data-sum-dep]', 'Plus a refundable deposit of ' + won(h.deposit) + ', separate from the total.');
+
+    var payEl = q(document, '[data-sum-pay]');
+    var names = { paypal: 'PayPal', wise: 'Wise', kbank: 'Korean bank transfer' };
+    payEl.textContent = state.payment ? names[state.payment] : 'not chosen yet';
+
+    var paylink = document.querySelector('[data-paylink]');
+    if (paylink) paylink.hidden = state.payment !== 'paypal';
+
+    var link = q(document, '[data-sum-link]');
+    if (link) link.setAttribute('href', state.home === 'mangwon' ? '#p-mangwon' : '#p-daeheung');
+  }
+
+  function setHome(key) {
+    state.home = key;
+    var tabs = document.querySelectorAll('[data-home-tab]');
+    for (var i = 0; i < tabs.length; i++) {
+      tabs[i].setAttribute('aria-selected', tabs[i].getAttribute('data-home-tab') === key ? 'true' : 'false');
+    }
+    var keys = Object.keys(panels);
+    for (var k = 0; k < keys.length; k++) {
+      panels[keys[k]].hidden = (keys[k] !== key);
+    }
+    syncAvail(key);
+  }
+
+  /* the check-in cannot sit before the home is free: keep min and value in line with availableFrom,
+     and push the check-out min to check-in + 30 nights whenever the home is switched */
+  function syncAvail(key) {
+    var p = panels[key];
+    var h = CONFIG.homes[key];
+    var inEl = q(p, '[data-in]');
+    var outEl = q(p, '[data-out]');
+    var avail = h.availableFrom;
+    inEl.min = avail;
+    var a = parseISO(inEl.value);
+    if (!a || inEl.value < avail) {
+      inEl.value = avail;
+      a = parseISO(avail);
+      outEl.value = iso(addDays(a, CONFIG.minNights));
+    }
+    outEl.min = iso(addDays(a, CONFIG.minNights));
+    var b = parseISO(outEl.value);
+    if (!b || nightsBetween(a, b) <= 0) outEl.value = iso(addDays(a, CONFIG.minNights));
+    CAL.pick[key] = null;
+    CAL.hint[key] = '';
+    setCalMonth(key, a);
+    renderCard(key);
+  }
+
+  function initCard(key) {
+    var p = panels[key];
+    var h = CONFIG.homes[key];
+    var inEl = q(p, '[data-in]');
+    var outEl = q(p, '[data-out]');
+    var start = parseISO(h.availableFrom);
+
+    inEl.min = h.availableFrom;
+    outEl.min = iso(addDays(start, CONFIG.minNights));
+    inEl.value = iso(start);
+    outEl.value = iso(addDays(start, CONFIG.minNights));
+    setCalMonth(key, start);
+    CAL.pick[key] = null;
+    CAL.hint[key] = '';
+
+    /* one place that writes the dates: keeps the two date inputs, the calendar and the quote in step */
+    function apply(a, b) {
+      inEl.value = iso(a);
+      outEl.value = iso(b);
+      inEl.min = h.availableFrom;
+      outEl.min = iso(addDays(a, CONFIG.minNights));
+      CAL.pick[key] = null;
+      CAL.hint[key] = '';
+      renderCard(key);
+    }
+
+    inEl.addEventListener('change', function () {
+      var a = parseISO(inEl.value) || parseISO(h.availableFrom);
+      if (iso(a) < h.availableFrom) a = parseISO(h.availableFrom);
+      var b = parseISO(outEl.value);
+      if (!b || nightsBetween(a, b) <= 0) b = addDays(a, CONFIG.minNights);
+      setCalMonth(key, a);
+      apply(a, b);
+    });
+
+    outEl.addEventListener('change', function () {
+      var a = parseISO(inEl.value) || parseISO(h.availableFrom);
+      var b = parseISO(outEl.value);
+      if (!b || nightsBetween(a, b) <= 0) b = addDays(a, CONFIG.minNights);
+      apply(a, b);
+    });
+
+    var chips = p.querySelectorAll('[data-chips] button');
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].addEventListener('click', function () {
+        var n = Number(this.getAttribute('data-nights'));
+        var a = parseISO(inEl.value) || parseISO(h.availableFrom);
+        if (iso(a) < h.availableFrom) a = parseISO(h.availableFrom);
+        setCalMonth(key, a);
+        apply(a, addDays(a, n));
+      });
+    }
+
+    /* --- calendar: month arrows, and check-in then check-out in two taps --- */
+    var calRoot = q(p, '[data-cal]');
+    if (calRoot) {
+      q(calRoot, '[data-cal-prev]').addEventListener('click', function () {
+        var v = CAL.view[key];
+        setCalMonth(key, new Date(v.y, v.m - 1, 1));
+        renderCal(key);
+      });
+
+      q(calRoot, '[data-cal-next]').addEventListener('click', function () {
+        var v = CAL.view[key];
+        setCalMonth(key, new Date(v.y, v.m + 1, 1));
+        renderCal(key);
+      });
+
+      q(calRoot, '[data-cal-grid]').addEventListener('click', function (ev) {
+        var btn = ev.target.closest ? ev.target.closest('[data-cal-day]') : null;
+        if (!btn) return;
+
+        var s = btn.getAttribute('data-cal-day');
+        if (s < h.availableFrom) {
+          CAL.hint[key] = 'Already booked \u2014 this home is free from ' + fmtDate(parseISO(h.availableFrom)) + '.';
+          renderCal(key);
+          return;
+        }
+
+        var dt = parseISO(s);
+        var pin = CAL.pick[key] ? parseISO(CAL.pick[key]) : null;
+
+        if (!pin || dt.getTime() <= pin.getTime()) {
+          /* first tap, or a fresh check-in that overtakes the pending one */
+          CAL.pick[key] = s;
+          CAL.hint[key] = '';
+          inEl.value = s;
+          outEl.value = iso(addDays(dt, CONFIG.minNights));
+          outEl.min = iso(addDays(dt, CONFIG.minNights));
+          renderCard(key);
+          return;
+        }
+
+        apply(pin, dt);
+      });
+    }
+
+    renderCard(key);
+  }
+
+  var tabs = document.querySelectorAll('[data-home-tab]');
+  for (var t = 0; t < tabs.length; t++) {
+    tabs[t].addEventListener('click', function () {
+      setHome(this.getAttribute('data-home-tab'));
+    });
+  }
+
+  initCard('mangwon');
+  initCard('daeheung');
+  setHome('mangwon');
+
+  /* ---------- payment ---------- */
+  var pays = document.querySelectorAll('[data-pay]');
+  for (var i = 0; i < pays.length; i++) {
+    pays[i].addEventListener('click', function () {
+      state.payment = this.getAttribute('data-pay');
+      for (var j = 0; j < pays.length; j++) {
+        pays[j].setAttribute('aria-checked', pays[j] === this ? 'true' : 'false');
+      }
+      document.querySelector('.pays').classList.remove('bad');
+      var paylink = document.querySelector('[data-paylink]');
+      if (paylink) paylink.hidden = state.payment !== 'paypal';
+      updateSummary();
+    });
+  }
+
+  /* ---------- form ---------- */
+  var form = document.getElementById('bookForm');
+  var success = document.getElementById('success');
+  var notice = document.getElementById('formNotice');
+  var receipt = document.getElementById('receipt');
+
+  function fieldError(el, msg) {
+    var field = el.closest('.field');
+    var slot = field ? field.querySelector('.err') : null;
+    if (field) field.classList.toggle('bad', !!msg);
+    if (slot) slot.textContent = msg || '';
+    return !!msg;
+  }
+
+  function checkError(el, msg) {
+    el.closest('.check').classList.toggle('bad', !!msg);
+    return !!msg;
+  }
+
+  function validate() {
+    var bad = [];
+    var name = document.getElementById('f-name');
+    var email = document.getElementById('f-email');
+    var pet = document.getElementById('f-pet');
+    var rules = document.getElementById('f-rules');
+
+    if (fieldError(name, name.value.trim() ? '' : 'Tell the host your name.')) bad.push(name);
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim());
+    if (fieldError(email, email.value.trim() ? (emailOk ? '' : 'That email looks incomplete.') : 'The host needs an email to reply.')) bad.push(email);
+    if (checkError(pet, pet.checked ? '' : 'Please confirm no pet is coming.')) bad.push(pet);
+    if (checkError(rules, rules.checked ? '' : 'Please accept the house rules.')) bad.push(rules);
+
+    var a = activeQuote();
+    var dateMsg = '';
+    if (!a.card.a || !a.card.b || a.card.nights <= 0) dateMsg = 'Choose your dates in the rate card first.';
+    else if (a.card.nights < CONFIG.minNights) dateMsg = 'The minimum stay is ' + CONFIG.minNights + ' nights.';
+    else {
+      var avail = parseISO(CONFIG.homes[state.home].availableFrom);
+      if (a.card.a.getTime() < avail.getTime()) dateMsg = 'This home is free from ' + fmtDate(avail) + '.';
+    }
+    if (dateMsg) bad.push(document.querySelector('.stayline'));
+    setText(document, '[data-date-err]', dateMsg);
+
+    if (!state.payment) {
+      document.querySelector('.pays').classList.add('bad');
+      bad.push(document.querySelector('.pays'));
+    } else {
+      document.querySelector('.pays').classList.remove('bad');
+    }
+
+    var messages = [];
+    if (bad.indexOf(name) > -1) messages.push('your name');
+    if (bad.indexOf(email) > -1) messages.push('your email');
+    if (dateMsg) messages.push('valid dates');
+    if (!state.payment) messages.push('a payment method');
+    if (bad.indexOf(pet) > -1) messages.push('the pet confirmation');
+    if (bad.indexOf(rules) > -1) messages.push('the house rules');
+
+    if (messages.length) {
+      notice.hidden = false;
+      notice.textContent = 'Almost — please add ' + messages.join(', ') + '.';
+      return false;
+    }
+    notice.hidden = true;
+    return true;
+  }
+
+  function buildSummary() {
+    var a = activeQuote();
+    var h = CONFIG.homes[state.home];
+    var name = document.getElementById('f-name').value.trim();
+    var email = document.getElementById('f-email').value.trim();
+    var contact = document.getElementById('f-contact').value.trim();
+    var guests = document.getElementById('f-guests').value;
+    var purpose = document.getElementById('f-purpose').value;
+    var note = document.getElementById('f-note').value.trim();
+    var payNames = { paypal: 'PayPal', wise: 'Wise', kbank: 'Korean bank transfer' };
+    var qq = a.quote;
+
+    var lines = [];
+    lines.push('DIRECT BOOKING REQUEST');
+    lines.push('');
+    lines.push('Home: ' + h.name);
+    lines.push('Dates: ' + fmtDate(a.card.a) + ' -> ' + fmtDate(a.card.b) + ' (' + qq.nights + ' nights)');
+    lines.push('Guests: ' + guests);
+    lines.push('Guest: ' + name);
+    lines.push('Email: ' + email);
+    if (contact) lines.push('WhatsApp / KakaoTalk: ' + contact);
+    lines.push('In Seoul for: ' + purpose);
+    lines.push('Payment method: ' + payNames[state.payment]);
+    if (state.payment === 'paypal') {
+      lines.push('PayPal link: https://paypal.me/travelerMJ');
+      lines.push('(Send through the link once the dates are confirmed and the lease is signed.)');
+      lines.push('Approx. 7.5% PayPal & currency conversion fee may apply, on top of the amount you send.');
+    }
+    lines.push('Pets: none');
+    lines.push('House rules: read and accepted');
+    if (note) lines.push('Note: ' + note);
+    lines.push('');
+    lines.push('QUOTE');
+    lines.push('Rent (' + qq.nights + ' nights): ' + won(qq.rent));
+    if (qq.credit > 0) {
+      lines.push(h.bonusKind === 'nights'
+        ? 'Long-stay bonus (' + qq.free + ' nights free): ' + won(-qq.credit)
+        : 'Long-stay discount (' + qq.pct + '% off rent): ' + won(-qq.credit));
+    }
+    lines.push('Maintenance (' + qq.nights + ' nights): ' + won(qq.maint));
+    lines.push('Cleaning (one-time): ' + won(qq.cleaning));
+    lines.push('Total: ' + won(qq.total));
+    lines.push('Deposit (refundable, separate): ' + won(qq.deposit));
+    lines.push('Payable directly to the host. No platform fee.');
+    lines.push('');
+    lines.push('Sent from the direct booking page.');
+    return lines.join('\n');
+  }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (!validate()) {
+      notice.scrollIntoView({ block: 'center' });
+      return;
+    }
+    receipt.textContent = buildSummary();
+    form.hidden = true;
+    success.hidden = false;
+    success.scrollIntoView({ block: 'start' });
+  });
+
+  document.getElementById('editBtn').addEventListener('click', function () {
+    success.hidden = true;
+    form.hidden = false;
+    document.getElementById('copiedMsg').textContent = 'Press and hold the summary to copy it if the button does nothing.';
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function () {
+    var btn = this;
+    var text = receipt.textContent;
+    var msg = document.getElementById('copiedMsg');
+
+    function done(ok) {
+      if (ok) {
+        var original = btn.textContent;
+        btn.textContent = 'Copied';
+        msg.textContent = 'Now paste it into KakaoTalk or WhatsApp — say hello to Traveler_MJ.';
+        setTimeout(function () { btn.textContent = original; }, 2600);
+      } else {
+        msg.textContent = 'Copying is blocked on this screen. Press and hold the summary above, select all, and copy it from there.';
+      }
+    }
+
+    function legacyCopy() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', 'readonly');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    if (legacyCopy()) { done(true); return; }
+    done(false);
+  });
+
+  updateSummary();
+})();
+</script>
+<script>
+(function () {
+  'use strict';
+  var albums = [].slice.call(document.querySelectorAll('[data-album]'));
+  if (!albums.length) return;
+
+  var lb = document.querySelector('[data-lb]');
+  var lbImg = lb.querySelector('[data-lb-img]');
+  var lbCap = lb.querySelector('[data-lb-cap]');
+  var lbCount = lb.querySelector('[data-lb-count]');
+  var cur = { album: null, i: 0 };
+
+  function shotsOf(al) { return [].slice.call(al.querySelectorAll('.shot')); }
+
+  function paint(al, i) {
+    var shots = shotsOf(al);
+    i = Math.max(0, Math.min(shots.length - 1, i));
+    var count = al.querySelector('[data-count]');
+    if (count) count.textContent = i + 1;
+    var cap = al.querySelector('[data-caption]');
+    if (cap) cap.textContent = shots[i].getAttribute('data-cap') || '';
+    var bar = al.querySelector('[data-progress]');
+    if (bar) bar.style.width = ((i + 1) / shots.length * 100).toFixed(2) + '%';
+    al.querySelector('[data-prev]').disabled = i === 0;
+    al.querySelector('[data-next]').disabled = i === shots.length - 1;
+    al.setAttribute('data-index', i);
+  }
+
+  function goTo(al, i, smooth) {
+    var shots = shotsOf(al);
+    i = Math.max(0, Math.min(shots.length - 1, i));
+    var el = shots[i];
+    var strip = al.querySelector('[data-strip]');
+    var pad = parseFloat(getComputedStyle(strip).paddingLeft) || 0;
+    strip.scrollTo({ left: Math.max(0, el.offsetLeft - pad), behavior: smooth === false ? 'auto' : 'smooth' });
+    paint(al, i);
+  }
+
+  function nearest(strip) {
+    var shots = [].slice.call(strip.querySelectorAll('.shot'));
+    var left = strip.scrollLeft, right = left + strip.clientWidth;
+    var best = 0, bw = -1;
+    for (var i = 0; i < shots.length; i++) {
+      var a = shots[i].offsetLeft, b = a + shots[i].offsetWidth;
+      var overlap = Math.min(b, right) - Math.max(a, left);
+      if (overlap > bw) { bw = overlap; best = i; }
+    }
+    return best;
+  }
+
+  albums.forEach(function (al) {
+    var strip = al.querySelector('[data-strip]');
+    var raf = null;
+    strip.addEventListener('scroll', function () {
+      if (raf) return;
+      raf = requestAnimationFrame(function () {
+        raf = null;
+        paint(al, nearest(strip));
+      });
+    }, { passive: true });
+
+    al.querySelector('[data-prev]').addEventListener('click', function () {
+      goTo(al, nearest(strip) - 1);
+    });
+    al.querySelector('[data-next]').addEventListener('click', function () {
+      goTo(al, nearest(strip) + 1);
+    });
+
+    shotsOf(al).forEach(function (sh, i) {
+      sh.addEventListener('click', function () { openLb(al, i); });
+    });
+    paint(al, 0);
+  });
+
+  function render() {
+    var shots = shotsOf(cur.album);
+    var sh = shots[cur.i];
+    var img = sh.querySelector('img');
+    lbImg.src = img.getAttribute('src');
+    lbImg.alt = img.getAttribute('alt') || '';
+    lbCap.textContent = sh.getAttribute('data-cap') || '';
+    lbCount.textContent = (cur.i + 1) + ' / ' + shots.length;
+    lb.querySelector('[data-lb-prev]').style.visibility = cur.i === 0 ? 'hidden' : 'visible';
+    lb.querySelector('[data-lb-next]').style.visibility = cur.i === shots.length - 1 ? 'hidden' : 'visible';
+  }
+
+  function openLb(al, i) {
+    cur.album = al;
+    cur.i = i;
+    render();
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLb() {
+    lb.hidden = true;
+    lbImg.removeAttribute('src');
+    document.body.style.overflow = '';
+    if (cur.album) goTo(cur.album, cur.i);
+  }
+
+  function step(d) {
+    var shots = shotsOf(cur.album);
+    var n = cur.i + d;
+    if (n < 0 || n >= shots.length) return;
+    cur.i = n;
+    render();
+    goTo(cur.album, n);
+  }
+
+  lb.querySelector('[data-lb-close]').addEventListener('click', closeLb);
+  lb.querySelector('[data-lb-prev]').addEventListener('click', function () { step(-1); });
+  lb.querySelector('[data-lb-next]').addEventListener('click', function () { step(1); });
+  lb.addEventListener('click', function (ev) {
+    if (ev.target === lb || ev.target.classList.contains('lb-stage')) closeLb();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (lb.hidden) return;
+    if (ev.key === 'Escape') closeLb();
+    else if (ev.key === 'ArrowLeft') step(-1);
+    else if (ev.key === 'ArrowRight') step(1);
+  });
+
+  // a light swipe left/right inside the viewer
+  var sx = null;
+  lb.addEventListener('touchstart', function (ev) {
+    if (ev.touches.length === 1) sx = ev.touches[0].clientX;
+  }, { passive: true });
+  lb.addEventListener('touchend', function (ev) {
+    if (sx === null) return;
+    var dx = (ev.changedTouches[0].clientX - sx);
+    if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
+    sx = null;
+  }, { passive: true });
+})();
+</script>
+
+</body>
+</html>
